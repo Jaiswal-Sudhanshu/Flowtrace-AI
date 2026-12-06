@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "ft_9beaf9fcfa80a7",
+  "scene_id": "scene_65b2cf5a6200",
+  "seed": 15331073319785384594,
+  "question_family": "unique_shortest_path",
+  "question_spec": {
+    "question_family": "unique_shortest_path",
+    "graph_mode": "operational",
+    "answer_type": "component_path",
+    "source_id": "T01",
+    "target_id": "T03",
+    "relevant_component_ids": [
+      "T01",
+      "T03"
+    ],
+    "parameters": {},
+    "template_id": "unique_path_v1"
+  },
+  "question": "List the exact ordered sequence of component identifiers along the unique shortest operational path (by pipeline edge count) from T01 to T03.",
+  "image_path": "images/scene_000007.png",
+  "answer_type": "component_path",
+  "reference_answer": [
+    "T01",
+    "P01",
+    "V01",
+    "CV01",
+    "J01",
+    "V03",
+    "T03"
+  ],
+  "scene_difficulty": 2,
+  "topology_family": "converging",
+  "theme": "engineering",
+  "complexity": {
+    "reasoning_depth": 6,
+    "min_relevant_path_length": 6,
+    "branch_count": 0,
+    "relevant_state_dependent_components": 4,
+    "alternative_path_count": 1,
+    "relevant_component_count": 7,
+    "distractor_component_count": 5,
+    "has_directed_cycle": false
+  },
+  "semantic_fingerprint": "9beaf9fcfa80a7bdf80e178a56cfd1e3f7c9e7afca53ba12c9e10e99a31a2fbd",
+  "primary_solver_result": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": [
+      "T01",
+      "P01",
+      "V01",
+      "CV01",
+      "J01",
+      "V03",
+      "T03"
+    ],
+    "error": null,
+    "explanation": "Unique shortest path T01->T03: ['T01', 'P01', 'V01', 'CV01', 'J01', 'V03', 'T03'].",
+    "details": {}
+  },
+  "secondary_solver_result": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": [
+      "T01",
+      "P01",
+      "V01",
+      "CV01",
+      "J01",
+      "V03",
+      "T03"
+    ],
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "validation_status": "valid",
+  "response_format_instructions": "FlowTrace Simplified Connectivity Rules: (1) Flow follows directed pipeline arrows only and cannot travel backward. (2) Pipeline crossings marked with a bridge arc (no junction dot) do not connect. (3) Operational flow requires ACTIVE tanks/check-valves/junctions/filters, ON pumps, and OPEN isolation valves; CLOSED/OFF/FAULT/BLK/EMPTY/ISOL states block flow. Return ONLY valid JSON with the ordered list of component IDs from source to destination: {\"answer\": [\"T01\", \"P01\", \"T02\"]}.",
+  "generation_metadata": {
+    "source_scene_folder": "scene_000007",
+    "master_seed": 42
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "dataset_id": "twins_ffaf547f9d0c",
+  "passed": true,
+  "total_pairs": 100,
+  "valid_pairs": 100,
+  "invalid_pairs": 0,
+  "solver_disagreement_count": 0,
+  "validation_duration_seconds": 11.213,
+  "failure_reasons": {},
+  "invalid_pair_ids": []
+}

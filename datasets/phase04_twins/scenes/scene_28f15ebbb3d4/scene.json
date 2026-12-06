@@ -1,0 +1,493 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "scene_28f15ebbb3d4",
+  "seed": 15331073319785384594,
+  "components": [
+    {
+      "component_id": "T01",
+      "component_type": "source_tank",
+      "state": "active",
+      "position": {
+        "x": 96.0,
+        "y": 128.0
+      },
+      "label": "T01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "T02",
+      "component_type": "source_tank",
+      "state": "active",
+      "position": {
+        "x": 96.0,
+        "y": 288.0
+      },
+      "label": "T02",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "J01",
+      "component_type": "junction",
+      "state": "active",
+      "position": {
+        "x": 512.0,
+        "y": 128.0
+      },
+      "label": "J01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "T03",
+      "component_type": "destination_tank",
+      "state": "active",
+      "position": {
+        "x": 928.0,
+        "y": 128.0
+      },
+      "label": "T03",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "P01",
+      "component_type": "pump",
+      "state": "off",
+      "position": {
+        "x": 304.0,
+        "y": 128.0
+      },
+      "label": "P01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "V01",
+      "component_type": "valve",
+      "state": "open",
+      "position": {
+        "x": 512.0,
+        "y": 288.0
+      },
+      "label": "V01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "CV01",
+      "component_type": "check_valve",
+      "state": "active",
+      "position": {
+        "x": 720.0,
+        "y": 128.0
+      },
+      "label": "CV01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "left"
+      }
+    },
+    {
+      "component_id": "V02",
+      "component_type": "valve",
+      "state": "closed",
+      "position": {
+        "x": 304.0,
+        "y": 288.0
+      },
+      "label": "V02",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "CV02",
+      "component_type": "check_valve",
+      "state": "blocked",
+      "position": {
+        "x": 512.0,
+        "y": 448.0
+      },
+      "label": "CV02",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "F01",
+      "component_type": "filter",
+      "state": "active",
+      "position": {
+        "x": 720.0,
+        "y": 448.0
+      },
+      "label": "F01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "CV03",
+      "component_type": "check_valve",
+      "state": "active",
+      "position": {
+        "x": 928.0,
+        "y": 288.0
+      },
+      "label": "CV03",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "left"
+      }
+    },
+    {
+      "component_id": "V03",
+      "component_type": "valve",
+      "state": "open",
+      "position": {
+        "x": 720.0,
+        "y": 288.0
+      },
+      "label": "V03",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "connection_id": "E01",
+      "source_id": "T01",
+      "target_id": "P01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 124.0,
+          "y": 128.0
+        },
+        {
+          "x": 282.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E02",
+      "source_id": "P01",
+      "target_id": "V01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 326.0,
+          "y": 128.0
+        },
+        {
+          "x": 448.0,
+          "y": 128.0
+        },
+        {
+          "x": 448.0,
+          "y": 288.0
+        },
+        {
+          "x": 488.0,
+          "y": 288.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E03",
+      "source_id": "V01",
+      "target_id": "CV01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 536.0,
+          "y": 288.0
+        },
+        {
+          "x": 656.0,
+          "y": 288.0
+        },
+        {
+          "x": 656.0,
+          "y": 144.0
+        },
+        {
+          "x": 672.0,
+          "y": 144.0
+        },
+        {
+          "x": 672.0,
+          "y": 128.0
+        },
+        {
+          "x": 696.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E04",
+      "source_id": "CV01",
+      "target_id": "J01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 696.0,
+          "y": 128.0
+        },
+        {
+          "x": 522.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E05",
+      "source_id": "T02",
+      "target_id": "V02",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 124.0,
+          "y": 288.0
+        },
+        {
+          "x": 280.0,
+          "y": 288.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E06",
+      "source_id": "V02",
+      "target_id": "CV02",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 328.0,
+          "y": 288.0
+        },
+        {
+          "x": 448.0,
+          "y": 288.0
+        },
+        {
+          "x": 448.0,
+          "y": 448.0
+        },
+        {
+          "x": 488.0,
+          "y": 448.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E07",
+      "source_id": "CV02",
+      "target_id": "F01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 536.0,
+          "y": 448.0
+        },
+        {
+          "x": 696.0,
+          "y": 448.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E08",
+      "source_id": "F01",
+      "target_id": "CV03",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 744.0,
+          "y": 448.0
+        },
+        {
+          "x": 864.0,
+          "y": 448.0
+        },
+        {
+          "x": 864.0,
+          "y": 288.0
+        },
+        {
+          "x": 904.0,
+          "y": 288.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E09",
+      "source_id": "CV03",
+      "target_id": "J01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 904.0,
+          "y": 288.0
+        },
+        {
+          "x": 880.0,
+          "y": 288.0
+        },
+        {
+          "x": 880.0,
+          "y": 192.0
+        },
+        {
+          "x": 576.0,
+          "y": 192.0
+        },
+        {
+          "x": 576.0,
+          "y": 128.0
+        },
+        {
+          "x": 522.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E10",
+      "source_id": "J01",
+      "target_id": "V03",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 522.0,
+          "y": 128.0
+        },
+        {
+          "x": 560.0,
+          "y": 128.0
+        },
+        {
+          "x": 560.0,
+          "y": 112.0
+        },
+        {
+          "x": 640.0,
+          "y": 112.0
+        },
+        {
+          "x": 640.0,
+          "y": 272.0
+        },
+        {
+          "x": 672.0,
+          "y": 272.0
+        },
+        {
+          "x": 672.0,
+          "y": 288.0
+        },
+        {
+          "x": 696.0,
+          "y": 288.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E11",
+      "source_id": "V03",
+      "target_id": "T03",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 744.0,
+          "y": 288.0
+        },
+        {
+          "x": 864.0,
+          "y": 288.0
+        },
+        {
+          "x": 864.0,
+          "y": 128.0
+        },
+        {
+          "x": 900.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    }
+  ],
+  "metadata": {
+    "topology_family": "converging",
+    "difficulty": 2,
+    "generator_version": "0.1.0",
+    "canvas_width": 1088,
+    "canvas_height": 688,
+    "theme": "engineering",
+    "structural_metrics": {
+      "node_count": 12,
+      "edge_count": 11,
+      "source_count": 2,
+      "destination_count": 1,
+      "branch_count": 0,
+      "bypass_edge_count": 0,
+      "has_cycle": false,
+      "graph_density": 0.0833
+    },
+    "canonical_hash": "28f15ebbb3d41b4028ca8cbb0fa422712f937a35243c70f0741269185867fa34"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "alternative_routing": {
+    "image": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    }
+  },
+  "component_counting": {
+    "image": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    }
+  },
+  "multi_hop_path": {
+    "image": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    }
+  },
+  "operational_reachability": {
+    "image": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    }
+  },
+  "state_recognition": {
+    "image": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    }
+  }
+}

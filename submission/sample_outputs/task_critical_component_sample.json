@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "ft_e508ccaa95c8e6",
+  "scene_id": "scene_65b2cf5a6200",
+  "seed": 15331073319785384594,
+  "question_family": "critical_component",
+  "question_spec": {
+    "question_family": "critical_component",
+    "graph_mode": "operational",
+    "answer_type": "component_set",
+    "source_id": "T01",
+    "target_id": "T03",
+    "relevant_component_ids": [
+      "T01",
+      "T03"
+    ],
+    "parameters": {
+      "candidate_type": "pump"
+    },
+    "template_id": "crit_pump_v1"
+  },
+  "question": "Which currently ON pumps would individually make destination tank T03 unreachable from source tank T01 if turned OFF?",
+  "image_path": "images/scene_000007.png",
+  "answer_type": "component_set",
+  "reference_answer": [
+    "P01"
+  ],
+  "scene_difficulty": 2,
+  "topology_family": "converging",
+  "theme": "engineering",
+  "complexity": {
+    "reasoning_depth": 6,
+    "min_relevant_path_length": 6,
+    "branch_count": 0,
+    "relevant_state_dependent_components": 1,
+    "alternative_path_count": 1,
+    "relevant_component_count": 3,
+    "distractor_component_count": 9,
+    "has_directed_cycle": false
+  },
+  "semantic_fingerprint": "e508ccaa95c8e6a13f2d0dbef170433d181d3f6e0375813366f6d2f30811a2e2",
+  "primary_solver_result": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": [
+      "P01"
+    ],
+    "error": null,
+    "explanation": "Critical pump components for T01->T03: ['P01'].",
+    "details": {}
+  },
+  "secondary_solver_result": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": [
+      "P01"
+    ],
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "validation_status": "valid",
+  "response_format_instructions": "FlowTrace Simplified Connectivity Rules: (1) Flow follows directed pipeline arrows only and cannot travel backward. (2) Pipeline crossings marked with a bridge arc (no junction dot) do not connect. (3) Operational flow requires ACTIVE tanks/check-valves/junctions/filters, ON pumps, and OPEN isolation valves; CLOSED/OFF/FAULT/BLK/EMPTY/ISOL states block flow. Return ONLY valid JSON with a list of component IDs (or [] if none): {\"answer\": [\"T02\", \"T03\"]}.",
+  "generation_metadata": {
+    "source_scene_folder": "scene_000007",
+    "master_seed": 42
+  }
+}

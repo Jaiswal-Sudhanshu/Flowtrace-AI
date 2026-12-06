@@ -1,0 +1,81 @@
+{
+  "scene_id": "scene_00d3d554041f",
+  "passed": true,
+  "checks": [
+    {
+      "name": "unique_component_ids",
+      "passed": true,
+      "detail": "34 components"
+    },
+    {
+      "name": "unique_connection_ids",
+      "passed": true,
+      "detail": "33 connections"
+    },
+    {
+      "name": "valid_connection_endpoints",
+      "passed": true,
+      "detail": "33 edges checked"
+    },
+    {
+      "name": "valid_component_states",
+      "passed": true,
+      "detail": "all component types & states valid"
+    },
+    {
+      "name": "source_and_destination_present",
+      "passed": true,
+      "detail": "sources=4, destinations=1"
+    },
+    {
+      "name": "physical_connectivity",
+      "passed": true,
+      "detail": "nodes=34, edges=33"
+    },
+    {
+      "name": "topology_characteristics",
+      "passed": true,
+      "detail": "sources=4, merge_nodes=2"
+    },
+    {
+      "name": "canvas_bounds_and_label_clipping",
+      "passed": true,
+      "detail": "all components and labels within safe canvas"
+    },
+    {
+      "name": "no_component_overlaps",
+      "passed": true,
+      "detail": "no component or label overlaps"
+    },
+    {
+      "name": "valid_pipeline_routing",
+      "passed": true,
+      "detail": "all pipelines orthogonal and collision-free"
+    },
+    {
+      "name": "no_answer_leakage_in_svg",
+      "passed": true,
+      "detail": "clean"
+    },
+    {
+      "name": "valid_svg_structure",
+      "passed": true,
+      "detail": "SVG 1712x1008"
+    },
+    {
+      "name": "svg_scene_consistency",
+      "passed": true,
+      "detail": "svg_comps=34/34, svg_conns=33/33"
+    },
+    {
+      "name": "valid_png_rendering",
+      "passed": true,
+      "detail": "PNG 1712x1008, stddev=99.88"
+    }
+  ],
+  "errors": [],
+  "svg_component_count": 34,
+  "svg_connection_count": 33,
+  "png_width": 1712,
+  "png_height": 1008
+}

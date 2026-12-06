@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "ftp_81e49cdaa7131e",
+  "original_task_id": "ft_c545f0c78c06ed",
+  "twin_task_id": "ft_61526adf7f3fef",
+  "original_scene_id": "scene_aab9227c01bc",
+  "twin_scene_id": "scene_6f3bd6bb06ba",
+  "question_family": "physical_reachability",
+  "question_spec": {
+    "question_family": "physical_reachability",
+    "graph_mode": "physical",
+    "answer_type": "component_set",
+    "source_id": "T01",
+    "target_id": null,
+    "relevant_component_ids": [
+      "T01",
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "parameters": {},
+    "template_id": "phys_reach_v1"
+  },
+  "question": "Ignoring component operating states, which destination tanks are reachable from source tank T01 via directed pipeline paths?",
+  "answer_type": "component_set",
+  "scene_difficulty": 4,
+  "topology_family": "multi_stage",
+  "pair_category": "answer_preserving_semantic",
+  "intervention_operator": "bypass_availability",
+  "target_id": "V03",
+  "original_value": "open",
+  "modified_value": "closed",
+  "appearance_params": {},
+  "expected_answer_relationship": "preserved",
+  "verified_answer_relationship": "preserved",
+  "original_reference_answer": [
+    "T04",
+    "T05",
+    "T06"
+  ],
+  "twin_reference_answer": [
+    "T04",
+    "T05",
+    "T06"
+  ],
+  "original_image_path": "images/img_9c4c6542b955.png",
+  "twin_image_path": "images/img_04ead64cb268.png",
+  "layout_invariance_verified": true,
+  "semantic_difference_count": 1,
+  "visual_diff": {
+    "original_dimensions": [
+      1920,
+      848
+    ],
+    "twin_dimensions": [
+      1920,
+      848
+    ],
+    "dimensions_match": true,
+    "changed_pixel_count": 2253,
+    "total_pixel_count": 1628160,
+    "changed_pixel_fraction": 0.001384,
+    "mean_abs_diff": 0.1375,
+    "diff_bbox": [
+      307,
+      25,
+      1181,
+      329
+    ],
+    "target_region_bbox": [
+      1072,
+      252,
+      1200,
+      350
+    ],
+    "target_region_changed": true,
+    "unrelated_region_max_fraction": 0.0,
+    "mask_path": "mask_ftp_81e49cdaa7131e.png"
+  },
+  "primary_solver_original": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": [
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "error": null,
+    "explanation": "Physical destinations from T01: ['T04', 'T05', 'T06'].",
+    "details": {}
+  },
+  "secondary_solver_original": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": [
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "primary_solver_twin": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": [
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "error": null,
+    "explanation": "Physical destinations from T01: ['T04', 'T05', 'T06'].",
+    "details": {}
+  },
+  "secondary_solver_twin": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": [
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "generation_seed": 115586123937892974,
+  "validation_status": "valid"
+}

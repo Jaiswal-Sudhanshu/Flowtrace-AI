@@ -1,0 +1,607 @@
+{
+  "note": "Live successful evaluations, blocked/failed live probes, and deterministic MOCK infrastructure checks are strictly separated.",
+  "live_successful_experiments": [
+    {
+      "experiment_id": "exp_708d813ce451",
+      "execution_kind": "live",
+      "provider": "gemini",
+      "requested_model": "gemini-3.5-flash-lite",
+      "returned_model": "gemini-3.5-flash-lite",
+      "dataset_id": "bmk_29aaaa2aa774",
+      "dataset_kind": "benchmark",
+      "status": "completed",
+      "requests_attempted": 5,
+      "requests_succeeded": 5,
+      "requests_failed": 0,
+      "total_input_tokens": 6598,
+      "total_output_tokens": 61,
+      "estimated_cost_usd": null,
+      "mode_summaries": {
+        "image": {
+          "mode": "image",
+          "total_attempted": 5,
+          "valid_completed": 5,
+          "correct_count": 4,
+          "incorrect_count": 1,
+          "invalid_format_count": 0,
+          "api_failure_count": 0,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "end_to_end_accuracy": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "completion_rate": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "macro_family_accuracy": 0.8,
+          "mean_latency_ms": 2908.3,
+          "median_latency_ms": 3360.12,
+          "total_input_tokens": 6598,
+          "total_output_tokens": 61,
+          "estimated_cost_usd": null,
+          "accuracy_ci": null
+        }
+      },
+      "counterfactual": null,
+      "failure_counts": {
+        "multi_hop_path_error": 1
+      }
+    }
+  ],
+  "live_blocked_or_failed_probes": [
+    {
+      "experiment_id": "exp_65c4ee542078",
+      "execution_kind": "live",
+      "provider": "gemini",
+      "requested_model": "gemini-2.5-flash",
+      "returned_model": null,
+      "dataset_id": "bmk_29aaaa2aa774",
+      "dataset_kind": "benchmark",
+      "status": "completed",
+      "requests_attempted": 5,
+      "requests_succeeded": 0,
+      "requests_failed": 5,
+      "total_input_tokens": null,
+      "total_output_tokens": null,
+      "estimated_cost_usd": null,
+      "mode_summaries": {
+        "image": {
+          "mode": "image",
+          "total_attempted": 5,
+          "valid_completed": 0,
+          "correct_count": 0,
+          "incorrect_count": 0,
+          "invalid_format_count": 0,
+          "api_failure_count": 5,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "end_to_end_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "completion_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0
+          },
+          "macro_family_accuracy": 0.0,
+          "mean_latency_ms": 860.02,
+          "median_latency_ms": 801.69,
+          "total_input_tokens": null,
+          "total_output_tokens": null,
+          "estimated_cost_usd": null,
+          "accuracy_ci": null
+        }
+      },
+      "counterfactual": null,
+      "failure_counts": {
+        "execution_failure": 5
+      }
+    },
+    {
+      "experiment_id": "exp_58b2a390dff0",
+      "execution_kind": "live",
+      "provider": "anthropic",
+      "requested_model": "claude-sonnet-4-20250514",
+      "returned_model": null,
+      "dataset_id": "bmk_29aaaa2aa774",
+      "dataset_kind": "benchmark",
+      "status": "completed",
+      "requests_attempted": 5,
+      "requests_succeeded": 0,
+      "requests_failed": 5,
+      "total_input_tokens": null,
+      "total_output_tokens": null,
+      "estimated_cost_usd": null,
+      "mode_summaries": {
+        "image": {
+          "mode": "image",
+          "total_attempted": 5,
+          "valid_completed": 0,
+          "correct_count": 0,
+          "incorrect_count": 0,
+          "invalid_format_count": 0,
+          "api_failure_count": 5,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "end_to_end_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "completion_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0
+          },
+          "macro_family_accuracy": 0.0,
+          "mean_latency_ms": 44530.29,
+          "median_latency_ms": 43680.19,
+          "total_input_tokens": null,
+          "total_output_tokens": null,
+          "estimated_cost_usd": null,
+          "accuracy_ci": null
+        }
+      },
+      "counterfactual": null,
+      "failure_counts": {
+        "execution_failure": 5
+      }
+    },
+    {
+      "experiment_id": "exp_3742e6507538",
+      "execution_kind": "live",
+      "provider": "anthropic",
+      "requested_model": "claude-sonnet-4-20250514",
+      "returned_model": null,
+      "dataset_id": "bmk_29aaaa2aa774",
+      "dataset_kind": "benchmark",
+      "status": "completed",
+      "requests_attempted": 5,
+      "requests_succeeded": 0,
+      "requests_failed": 5,
+      "total_input_tokens": null,
+      "total_output_tokens": null,
+      "estimated_cost_usd": null,
+      "mode_summaries": {
+        "image": {
+          "mode": "image",
+          "total_attempted": 5,
+          "valid_completed": 0,
+          "correct_count": 0,
+          "incorrect_count": 0,
+          "invalid_format_count": 0,
+          "api_failure_count": 5,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "end_to_end_accuracy": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "completion_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1.0
+          },
+          "macro_family_accuracy": 0.0,
+          "mean_latency_ms": 0.09,
+          "median_latency_ms": 0.09,
+          "total_input_tokens": null,
+          "total_output_tokens": null,
+          "estimated_cost_usd": null,
+          "accuracy_ci": null
+        }
+      },
+      "counterfactual": null,
+      "failure_counts": {
+        "execution_failure": 5
+      }
+    }
+  ],
+  "mock_infrastructure_tests": [
+    {
+      "experiment_id": "mock_775dbe689701",
+      "execution_kind": "mock",
+      "provider": "mock",
+      "requested_model": "mock-twin-v1",
+      "returned_model": "mock-twin-v1-mock",
+      "dataset_id": "twins_ffaf547f9d0c",
+      "dataset_kind": "twins",
+      "status": "completed",
+      "requests_attempted": 33,
+      "requests_succeeded": 33,
+      "requests_failed": 0,
+      "total_input_tokens": 3960,
+      "total_output_tokens": 396,
+      "estimated_cost_usd": null,
+      "mode_summaries": {
+        "image": {
+          "mode": "image",
+          "total_attempted": 33,
+          "valid_completed": 33,
+          "correct_count": 2,
+          "incorrect_count": 31,
+          "invalid_format_count": 0,
+          "api_failure_count": 0,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 2,
+            "denominator": 33,
+            "value": 0.0606
+          },
+          "end_to_end_accuracy": {
+            "numerator": 2,
+            "denominator": 33,
+            "value": 0.0606
+          },
+          "completion_rate": {
+            "numerator": 33,
+            "denominator": 33,
+            "value": 1.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 33,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 0,
+            "denominator": 33,
+            "value": 0.0
+          },
+          "macro_family_accuracy": 0.0833,
+          "mean_latency_ms": 1.5,
+          "median_latency_ms": 1.5,
+          "total_input_tokens": 3960,
+          "total_output_tokens": 396,
+          "estimated_cost_usd": null,
+          "accuracy_ci": {
+            "estimate": 0.0606,
+            "ci_lower": 0.0,
+            "ci_upper": 0.1562,
+            "cluster_count": 27,
+            "bootstrap_resamples": 500,
+            "cluster_unit": "scene"
+          }
+        }
+      },
+      "counterfactual": {
+        "pair_metrics": {
+          "total_pairs": 20,
+          "evaluated_predictions": 33,
+          "missing_response_count": 0,
+          "api_error_count": 0,
+          "parse_error_count": 0,
+          "baseline_accuracy": {
+            "numerator": 1,
+            "denominator": 13,
+            "value": 0.0769
+          },
+          "semantic_twin_accuracy": {
+            "numerator": 1,
+            "denominator": 16,
+            "value": 0.0625
+          },
+          "joint_pair_accuracy": {
+            "numerator": 1,
+            "denominator": 20,
+            "value": 0.05
+          },
+          "conditional_counterfactual_accuracy": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "appearance_robustness": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "answer_preserving_consistency": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "semantic_answer_change_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "value": 0.0
+          },
+          "semantic_correct_change_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "value": 0.0
+          }
+        },
+        "incomplete_pair_count": 0,
+        "incorrect_answer_persistence_rate": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "answer_preserving_control_accuracy": {
+          "numerator": 1,
+          "denominator": 8,
+          "value": 0.125
+        },
+        "by_category": {
+          "answer_changing_semantic": {
+            "numerator": 0,
+            "denominator": 8,
+            "value": 0.0
+          },
+          "answer_preserving_semantic": {
+            "numerator": 1,
+            "denominator": 8,
+            "value": 0.125
+          },
+          "appearance_only": {
+            "numerator": 0,
+            "denominator": 4,
+            "value": 0.0
+          }
+        },
+        "by_operator": {
+          "bypass_availability": {
+            "numerator": 0,
+            "denominator": 4,
+            "value": 0.0
+          },
+          "direction_reversal": {
+            "numerator": 1,
+            "denominator": 4,
+            "value": 0.25
+          },
+          "font_scale": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "pump_state": {
+            "numerator": 0,
+            "denominator": 4,
+            "value": 0.0
+          },
+          "stroke_weight": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "theme_blueprint": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "theme_monochrome": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "valve_state": {
+            "numerator": 0,
+            "denominator": 4,
+            "value": 0.0
+          }
+        },
+        "pair_joint_ci": {
+          "estimate": 0.05,
+          "ci_lower": 0.0,
+          "ci_upper": 0.15,
+          "cluster_count": 20,
+          "bootstrap_resamples": 500,
+          "cluster_unit": "pair"
+        }
+      },
+      "failure_counts": {
+        "component_counting_error": 2,
+        "component_state_recognition_error": 2,
+        "critical_component_error": 4,
+        "direct_connectivity_error": 4,
+        "multi_hop_path_error": 5,
+        "operational_reachability_error": 5,
+        "physical_reachability_error": 8,
+        "upstream_dependency_error": 1
+      }
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "execution_kind": "mock",
+      "provider": "mock",
+      "requested_model": "mock-vision-v1",
+      "returned_model": "mock-vision-v1-mock",
+      "dataset_id": "bmk_29aaaa2aa774",
+      "dataset_kind": "benchmark",
+      "status": "completed",
+      "requests_attempted": 40,
+      "requests_succeeded": 40,
+      "requests_failed": 0,
+      "total_input_tokens": 3700,
+      "total_output_tokens": 480,
+      "estimated_cost_usd": null,
+      "mode_summaries": {
+        "image": {
+          "mode": "image",
+          "total_attempted": 20,
+          "valid_completed": 20,
+          "correct_count": 5,
+          "incorrect_count": 15,
+          "invalid_format_count": 0,
+          "api_failure_count": 0,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 5,
+            "denominator": 20,
+            "value": 0.25
+          },
+          "end_to_end_accuracy": {
+            "numerator": 5,
+            "denominator": 20,
+            "value": 0.25
+          },
+          "completion_rate": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 20,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 0,
+            "denominator": 20,
+            "value": 0.0
+          },
+          "macro_family_accuracy": 0.2,
+          "mean_latency_ms": 1.5,
+          "median_latency_ms": 1.5,
+          "total_input_tokens": 2400,
+          "total_output_tokens": 240,
+          "estimated_cost_usd": null,
+          "accuracy_ci": {
+            "estimate": 0.25,
+            "ci_lower": 0.0909,
+            "ci_upper": 0.45,
+            "cluster_count": 15,
+            "bootstrap_resamples": 500,
+            "cluster_unit": "scene"
+          }
+        },
+        "question_only": {
+          "mode": "question_only",
+          "total_attempted": 20,
+          "valid_completed": 20,
+          "correct_count": 5,
+          "incorrect_count": 15,
+          "invalid_format_count": 0,
+          "api_failure_count": 0,
+          "timeout_count": 0,
+          "rate_limit_count": 0,
+          "skipped_count": 0,
+          "valid_accuracy": {
+            "numerator": 5,
+            "denominator": 20,
+            "value": 0.25
+          },
+          "end_to_end_accuracy": {
+            "numerator": 5,
+            "denominator": 20,
+            "value": 0.25
+          },
+          "completion_rate": {
+            "numerator": 20,
+            "denominator": 20,
+            "value": 1.0
+          },
+          "invalid_response_rate": {
+            "numerator": 0,
+            "denominator": 20,
+            "value": 0.0
+          },
+          "api_failure_rate": {
+            "numerator": 0,
+            "denominator": 20,
+            "value": 0.0
+          },
+          "macro_family_accuracy": 0.2,
+          "mean_latency_ms": 1.5,
+          "median_latency_ms": 1.5,
+          "total_input_tokens": 1300,
+          "total_output_tokens": 240,
+          "estimated_cost_usd": null,
+          "accuracy_ci": {
+            "estimate": 0.25,
+            "ci_lower": 0.0909,
+            "ci_upper": 0.45,
+            "cluster_count": 15,
+            "bootstrap_resamples": 500,
+            "cluster_unit": "scene"
+          }
+        }
+      },
+      "counterfactual": null,
+      "failure_counts": {
+        "alternative_route_error": 6,
+        "component_counting_error": 4,
+        "critical_component_error": 8,
+        "direct_connectivity_error": 10,
+        "directed_cycle_detection_error": 2
+      }
+    }
+  ]
+}

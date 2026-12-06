@@ -1,0 +1,116 @@
+{
+  "dataset_id": "bmk_29aaaa2aa774",
+  "master_seed": 42,
+  "requested_count": 300,
+  "total_candidates": 1558,
+  "accepted_count": 300,
+  "rejected_count": 0,
+  "semantic_duplicate_count": 0,
+  "solver_disagreement_count": 0,
+  "solver_agreement_rate_pre_rejection": 1.0,
+  "unique_scenes": 30,
+  "generation_duration_seconds": 1.016,
+  "validation_duration_seconds": 0.524,
+  "question_family_distribution": {
+    "alternative_routing": 8,
+    "component_counting": 44,
+    "critical_component": 23,
+    "direct_connectivity": 44,
+    "directed_cycle_detection": 15,
+    "multi_hop_path": 39,
+    "operational_reachability": 22,
+    "physical_reachability": 44,
+    "state_recognition": 43,
+    "unique_shortest_path": 12,
+    "upstream_dependency": 6
+  },
+  "difficulty_distribution": {
+    "1": 39,
+    "2": 55,
+    "3": 50,
+    "4": 71,
+    "5": 85
+  },
+  "topology_distribution": {
+    "bypass": 59,
+    "converging": 65,
+    "linear": 27,
+    "multi_stage": 55,
+    "parallel_branching": 39,
+    "recirculation": 55
+  },
+  "answer_distribution_summary": {
+    "alternative_routing": {
+      "false": 6,
+      "true": 2
+    },
+    "component_counting": {
+      "1": 14,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "2": 13,
+      "3": 4,
+      "4": 6,
+      "5": 2,
+      "6": 1,
+      "8": 1
+    },
+    "critical_component": {
+      "empty_list": 7,
+      "non_empty_list": 16
+    },
+    "direct_connectivity": {
+      "non_empty_list": 44
+    },
+    "directed_cycle_detection": {
+      "false": 10,
+      "true": 5
+    },
+    "multi_hop_path": {
+      "3": 2,
+      "4": 4,
+      "5": 4,
+      "6": 1,
+      "7": 2,
+      "UNREACHABLE": 26
+    },
+    "operational_reachability": {
+      "empty_list": 11,
+      "non_empty_list": 11
+    },
+    "physical_reachability": {
+      "non_empty_list": 44
+    },
+    "state_recognition": {
+      "active": 11,
+      "blocked": 2,
+      "closed": 5,
+      "fault": 1,
+      "off": 2,
+      "on": 14,
+      "open": 8
+    },
+    "unique_shortest_path": {
+      "non_empty_list": 12
+    },
+    "upstream_dependency": {
+      "empty_list": 4,
+      "non_empty_list": 2
+    }
+  },
+  "rejection_reasons": {},
+  "candidate_accounting": {
+    "enumerated_candidates": 1558,
+    "ineligible_candidates": 826,
+    "duplicate_candidates": 0,
+    "attempted_validation": 1558,
+    "validation_failures": 0,
+    "eligible_unselected_candidates": 1258,
+    "accepted_tasks": 300,
+    "pre_selection_solver_agreed": 1558,
+    "pre_selection_solver_total": 1558,
+    "exported_solver_agreed": 300,
+    "exported_solver_total": 300
+  }
+}

@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowtrace"
+version = "0.1.0"
+description = "FlowTrace AI: Automated synthetic visual reasoning benchmark for industrial connectivity"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "FlowTrace AI Contributors" }
+]
+dependencies = [
+    "anthropic>=2.0.0,<3.0.0",
+    "fastapi>=0.115.0,<1.0.0",
+    "google-genai>=3.0.0,<4.0.0",
+    "httpx>=0.27.0,<1.0.0",
+    "networkx>=3.3,<4.0",
+    "numpy>=2.0.0,<3.0.0",
+    "openai>=3.0.0,<4.0.0",
+    "pillow>=11.0.0,<13.0.0",
+    "pydantic>=2.9.0,<3.0.0",
+    "pydantic-settings>=2.5.0,<3.0.0",
+    "python-dotenv>=1.0.0,<2.0.0",
+    "pyyaml>=6.0.2,<7.0.0",
+    "resvg-py>=0.5.0,<1.0.0",
+    "typer>=0.12.0,<1.0.0",
+    "uvicorn>=0.30.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0,<10.0.0",
+    "ruff>=0.7.0,<1.0.0",
+]
+
+[project.scripts]
+flowtrace = "flowtrace.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["B008"]

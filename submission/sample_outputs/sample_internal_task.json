@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "ft_2e7398e7dfe277",
+  "scene_id": "scene_95e55c3eda8b",
+  "seed": 15028430951448986425,
+  "question_family": "alternative_routing",
+  "question_spec": {
+    "question_family": "alternative_routing",
+    "graph_mode": "operational",
+    "answer_type": "boolean",
+    "source_id": "T01",
+    "target_id": "T02",
+    "relevant_component_ids": [
+      "T01",
+      "T02"
+    ],
+    "parameters": {
+      "min_routes": 2
+    },
+    "template_id": "alt_route_v1"
+  },
+  "question": "Are there at least two distinct simple directed paths from T01 to T02 through operational components?",
+  "image_path": "images/scene_000004.png",
+  "answer_type": "boolean",
+  "reference_answer": true,
+  "scene_difficulty": 1,
+  "topology_family": "bypass",
+  "theme": "engineering",
+  "complexity": {
+    "reasoning_depth": 5,
+    "min_relevant_path_length": 5,
+    "branch_count": 1,
+    "relevant_state_dependent_components": 0,
+    "alternative_path_count": 2,
+    "relevant_component_count": 2,
+    "distractor_component_count": 5,
+    "has_directed_cycle": false
+  },
+  "semantic_fingerprint": "2e7398e7dfe277bc509c60f25968b93a11738bd782c963dd2bbd5a1e49637222",
+  "primary_solver_result": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": true,
+    "error": null,
+    "explanation": "At least 2 simple routes T01->T02: True.",
+    "details": {}
+  },
+  "secondary_solver_result": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": true,
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "validation_status": "valid",
+  "response_format_instructions": "FlowTrace Simplified Connectivity Rules: (1) Flow follows directed pipeline arrows only and cannot travel backward. (2) Pipeline crossings marked with a bridge arc (no junction dot) do not connect. (3) Operational flow requires ACTIVE tanks/check-valves/junctions/filters, ON pumps, and OPEN isolation valves; CLOSED/OFF/FAULT/BLK/EMPTY/ISOL states block flow. Return ONLY valid JSON: {\"answer\": true} or {\"answer\": false}.",
+  "generation_metadata": {
+    "source_scene_folder": "scene_000004",
+    "master_seed": 42
+  }
+}

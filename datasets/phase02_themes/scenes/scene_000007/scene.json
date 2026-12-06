@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "scene_0c5b1d792cdd",
+  "seed": 7244614514621227843,
+  "components": [
+    {
+      "component_id": "T01",
+      "component_type": "source_tank",
+      "state": "active",
+      "position": {
+        "x": 96.0,
+        "y": 128.0
+      },
+      "label": "T01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "T02",
+      "component_type": "destination_tank",
+      "state": "active",
+      "position": {
+        "x": 720.0,
+        "y": 128.0
+      },
+      "label": "T02",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "P01",
+      "component_type": "pump",
+      "state": "on",
+      "position": {
+        "x": 304.0,
+        "y": 128.0
+      },
+      "label": "P01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    },
+    {
+      "component_id": "V01",
+      "component_type": "valve",
+      "state": "open",
+      "position": {
+        "x": 512.0,
+        "y": 128.0
+      },
+      "label": "V01",
+      "attributes": {
+        "label_pos": "bottom",
+        "orientation": "right"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "connection_id": "E01",
+      "source_id": "T01",
+      "target_id": "P01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 124.0,
+          "y": 128.0
+        },
+        {
+          "x": 282.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E02",
+      "source_id": "P01",
+      "target_id": "V01",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 326.0,
+          "y": 128.0
+        },
+        {
+          "x": 488.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "connection_id": "E03",
+      "source_id": "V01",
+      "target_id": "T02",
+      "direction": "directed",
+      "role": "pipeline",
+      "state": "open",
+      "geometry": [
+        {
+          "x": 536.0,
+          "y": 128.0
+        },
+        {
+          "x": 692.0,
+          "y": 128.0
+        }
+      ],
+      "attributes": {}
+    }
+  ],
+  "metadata": {
+    "topology_family": "linear",
+    "difficulty": 1,
+    "generator_version": "0.1.0",
+    "canvas_width": 880,
+    "canvas_height": 368,
+    "theme": "monochrome",
+    "structural_metrics": {
+      "node_count": 4,
+      "edge_count": 3,
+      "source_count": 1,
+      "destination_count": 1,
+      "branch_count": 0,
+      "bypass_edge_count": 0,
+      "has_cycle": false,
+      "graph_density": 0.25
+    },
+    "canonical_hash": "0c5b1d792cdd543eb7bdef5974efb04b0934444adbfa8e5c7959faa34d8d7323"
+  }
+}

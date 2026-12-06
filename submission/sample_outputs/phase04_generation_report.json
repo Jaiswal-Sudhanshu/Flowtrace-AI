@@ -1,0 +1,67 @@
+{
+  "dataset_id": "twins_ffaf547f9d0c",
+  "master_seed": 42,
+  "requested_count": 100,
+  "total_candidates": 856,
+  "accepted_count": 100,
+  "rejected_count": 26,
+  "solver_disagreement_count": 0,
+  "unique_source_scenes": 24,
+  "generation_duration_seconds": 59.016,
+  "validation_duration_seconds": 11.213,
+  "category_distribution": {
+    "answer_changing_semantic": 50,
+    "answer_preserving_semantic": 20,
+    "appearance_only": 30
+  },
+  "operator_distribution": {
+    "bypass_availability": 14,
+    "direction_reversal": 18,
+    "font_scale": 8,
+    "pump_state": 19,
+    "stroke_weight": 8,
+    "theme_blueprint": 7,
+    "theme_monochrome": 7,
+    "valve_state": 19
+  },
+  "question_family_distribution": {
+    "alternative_routing": 2,
+    "component_counting": 11,
+    "critical_component": 9,
+    "direct_connectivity": 7,
+    "multi_hop_path": 15,
+    "operational_reachability": 11,
+    "physical_reachability": 19,
+    "state_recognition": 19,
+    "upstream_dependency": 7
+  },
+  "difficulty_distribution": {
+    "1": 14,
+    "2": 34,
+    "3": 8,
+    "4": 31,
+    "5": 13
+  },
+  "topology_distribution": {
+    "bypass": 20,
+    "converging": 12,
+    "linear": 15,
+    "multi_stage": 22,
+    "parallel_branching": 9,
+    "recirculation": 22
+  },
+  "answer_type_distribution": {
+    "boolean": 2,
+    "categorical": 19,
+    "component_set": 53,
+    "hop_count": 15,
+    "integer": 11
+  },
+  "answer_relationship_distribution": {
+    "changed": 50,
+    "preserved": 50
+  },
+  "rejection_reasons": {
+    "solver_failure_or_ineligible_twin": 26
+  }
+}

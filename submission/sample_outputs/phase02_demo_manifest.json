@@ -1,0 +1,889 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "ds_b0c206b6a40c",
+  "master_seed": 42,
+  "generation_config": {
+    "count": 30,
+    "difficulty": "mixed",
+    "topology": "all",
+    "theme": "engineering",
+    "png_width": null,
+    "max_retries_per_scene": 8
+  },
+  "renderer_info": {
+    "flowtrace_version": "0.1.0",
+    "python_version": "3.14.5",
+    "resvg_py_version": "0.5.0",
+    "pillow_version": "12.3.0",
+    "networkx_version": "3.7"
+  },
+  "summary_metrics": {
+    "requested_count": 30,
+    "accepted_count": 30,
+    "rejected_attempts": 0,
+    "duration_seconds": 7.365,
+    "avg_components": 19.13,
+    "avg_edges": 18.77,
+    "topology_distribution": {
+      "bypass": 5,
+      "converging": 5,
+      "linear": 5,
+      "multi_stage": 5,
+      "parallel_branching": 5,
+      "recirculation": 5
+    },
+    "difficulty_distribution": {
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6
+    },
+    "theme_distribution": {
+      "engineering": 30
+    },
+    "rejection_reasons": {}
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_b4e9b222b272",
+      "seed": 13115697972783141396,
+      "topology_family": "bypass",
+      "difficulty": 1,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 7,
+        "edge_count": 7,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 1,
+        "bypass_edge_count": 2,
+        "has_cycle": false,
+        "graph_density": 0.1667
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000001/scene.json",
+        "diagram_svg": "scenes/scene_000001/diagram.svg",
+        "diagram_png": "scenes/scene_000001/diagram.png",
+        "validation_json": "scenes/scene_000001/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "7ffa324d4d1710799a24b8e49f684835f6de7a402b7f0564cb521a4f2408560e",
+        "diagram_svg_sha256": "2ff6a5bf0155dd8893d275bd97496ae67bacca94da74746b681e912c701b0726",
+        "diagram_png_sha256": "5c8001c97daa55f85410ec85662fb4a466bb65a6b9ccbf3f67a3e7f5368997ac"
+      }
+    },
+    {
+      "scene_id": "scene_84ebb21bccc3",
+      "seed": 13696153139457595587,
+      "topology_family": "multi_stage",
+      "difficulty": 4,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 24,
+        "edge_count": 24,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 2,
+        "bypass_edge_count": 2,
+        "has_cycle": false,
+        "graph_density": 0.0435
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000002/scene.json",
+        "diagram_svg": "scenes/scene_000002/diagram.svg",
+        "diagram_png": "scenes/scene_000002/diagram.png",
+        "validation_json": "scenes/scene_000002/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "6272704223959d161291caf2b3ad2c677b176c67eb82fbe25c43e2c1503815cd",
+        "diagram_svg_sha256": "ff8d6fae9e15abca43db118eb37726a37063d9baa14da4604d5e14bdba5ad921",
+        "diagram_png_sha256": "fa798d34e28067d2f1dad9b933e844e67c5316b3cbdb76768f00263e5e824f90"
+      }
+    },
+    {
+      "scene_id": "scene_00d3d554041f",
+      "seed": 8254674207186215180,
+      "topology_family": "converging",
+      "difficulty": 5,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 34,
+        "edge_count": 33,
+        "source_count": 4,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0294
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000003/scene.json",
+        "diagram_svg": "scenes/scene_000003/diagram.svg",
+        "diagram_png": "scenes/scene_000003/diagram.png",
+        "validation_json": "scenes/scene_000003/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "acaf2725efa1d550f3426b23fd801d5f3a0afed176920010291d269aef3e19a8",
+        "diagram_svg_sha256": "0e9a651d0159e6ea389ca385443364573ae06f33216fa9f39b525b459e3f134b",
+        "diagram_png_sha256": "6dfa41389e2766230ef0bbe3bed09e92a2bf739a9ee7a42a7ae02cf60a40efa4"
+      }
+    },
+    {
+      "scene_id": "scene_95e55c3eda8b",
+      "seed": 15028430951448986425,
+      "topology_family": "bypass",
+      "difficulty": 1,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 7,
+        "edge_count": 7,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 1,
+        "bypass_edge_count": 2,
+        "has_cycle": false,
+        "graph_density": 0.1667
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000004/scene.json",
+        "diagram_svg": "scenes/scene_000004/diagram.svg",
+        "diagram_png": "scenes/scene_000004/diagram.png",
+        "validation_json": "scenes/scene_000004/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "ae8ca5175412f498b86e48b06ede72695bd3ba9db8efd67210957e4765545a15",
+        "diagram_svg_sha256": "fd8a027032e0f37d6d82cf5cbb13c6ece14335852a42017f671da4e6c9a032b0",
+        "diagram_png_sha256": "86fa817698d04fe98e9b8961538473a72763c4401bb8e9376e21f722f9dd685d"
+      }
+    },
+    {
+      "scene_id": "scene_e0593f2f085a",
+      "seed": 11933188028349019278,
+      "topology_family": "recirculation",
+      "difficulty": 2,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 10,
+        "edge_count": 10,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 1,
+        "bypass_edge_count": 3,
+        "has_cycle": true,
+        "graph_density": 0.1111
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000005/scene.json",
+        "diagram_svg": "scenes/scene_000005/diagram.svg",
+        "diagram_png": "scenes/scene_000005/diagram.png",
+        "validation_json": "scenes/scene_000005/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "6e0ec81cbe1ce3c208bc66975db5da6f06420b028b6f6c7fa066553ac1dd1f08",
+        "diagram_svg_sha256": "a20ac9292b373b0bce82ec2cc527dc3494a79d6da4c62b8a3d261f6b357f10ba",
+        "diagram_png_sha256": "b1b6a29805d3959ce6cf2bb935f6fda97458a1414ecf98218b88bc2bc4133a2b"
+      }
+    },
+    {
+      "scene_id": "scene_72d1fe0a774d",
+      "seed": 8677503353071503514,
+      "topology_family": "recirculation",
+      "difficulty": 5,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 35,
+        "edge_count": 36,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 10,
+        "has_cycle": true,
+        "graph_density": 0.0303
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000006/scene.json",
+        "diagram_svg": "scenes/scene_000006/diagram.svg",
+        "diagram_png": "scenes/scene_000006/diagram.png",
+        "validation_json": "scenes/scene_000006/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "bbc06ae3c73dbe236cae85ebfd467cc1425e64c3d63232857fcc7c0f34a692f2",
+        "diagram_svg_sha256": "00f8e0c8b3816d1951591e4ccb1cd47fe9ae6a15886851d813accc42604d2f2d",
+        "diagram_png_sha256": "5f1a65d6606edb37208622bf997bc437e387b434dc450383c748477fc3728d9a"
+      }
+    },
+    {
+      "scene_id": "scene_65b2cf5a6200",
+      "seed": 15331073319785384594,
+      "topology_family": "converging",
+      "difficulty": 2,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 12,
+        "edge_count": 11,
+        "source_count": 2,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0833
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000007/scene.json",
+        "diagram_svg": "scenes/scene_000007/diagram.svg",
+        "diagram_png": "scenes/scene_000007/diagram.png",
+        "validation_json": "scenes/scene_000007/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "e6ef11573e531af74582df5ed35acc14835847e734841c733aac0ffa8f0756ea",
+        "diagram_svg_sha256": "be1f18531ab8336f8986dcc0711f96e73825a802f9dfac7ab1608d9ca117e995",
+        "diagram_png_sha256": "92cae00b2344d18e0db73189dbb09196014d02c27d63a05c508cd17d7c3fc0c5"
+      }
+    },
+    {
+      "scene_id": "scene_fe1b0de758a4",
+      "seed": 15875395137722840832,
+      "topology_family": "parallel_branching",
+      "difficulty": 1,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 6,
+        "edge_count": 5,
+        "source_count": 1,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.1667
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000008/scene.json",
+        "diagram_svg": "scenes/scene_000008/diagram.svg",
+        "diagram_png": "scenes/scene_000008/diagram.png",
+        "validation_json": "scenes/scene_000008/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "cb3d495f5d30176e01c2de9271b474c336beb73eec1092d83081796b374a248f",
+        "diagram_svg_sha256": "e0392e09b29cca9fbf455cbcf0f7d2d62925a4670a695321346c72bed04acbf9",
+        "diagram_png_sha256": "e0e58c5eaa069e9606976dc2fe572b8e2a6dbb77922bd132aff519b5f1ad32d6"
+      }
+    },
+    {
+      "scene_id": "scene_74d5126ccdaf",
+      "seed": 9135140970439149622,
+      "topology_family": "recirculation",
+      "difficulty": 5,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 44,
+        "edge_count": 45,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 13,
+        "has_cycle": true,
+        "graph_density": 0.0238
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000009/scene.json",
+        "diagram_svg": "scenes/scene_000009/diagram.svg",
+        "diagram_png": "scenes/scene_000009/diagram.png",
+        "validation_json": "scenes/scene_000009/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "bcc31e2f27a6caa42ce352c4602e450c7b31e43f0f72207e2a7b939be6862481",
+        "diagram_svg_sha256": "d3c7808e70b037d8a16b41276aa158ec3c8ba665f3496a00c585911fc6d138f7",
+        "diagram_png_sha256": "56a3c93c61bb410bdfe4982d00b16ec14ca14d201bcc8899bbdcc42c125aed99"
+      }
+    },
+    {
+      "scene_id": "scene_37bce8451783",
+      "seed": 17407186856664872709,
+      "topology_family": "bypass",
+      "difficulty": 4,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 26,
+        "edge_count": 27,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 2,
+        "bypass_edge_count": 10,
+        "has_cycle": false,
+        "graph_density": 0.0415
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000010/scene.json",
+        "diagram_svg": "scenes/scene_000010/diagram.svg",
+        "diagram_png": "scenes/scene_000010/diagram.png",
+        "validation_json": "scenes/scene_000010/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "1467cb8cba3a21832cb8e70172832d9abb73f0e987ffd505c17d3cff471c5544",
+        "diagram_svg_sha256": "79e30312c93978dc99fedc3170eeb474fb214c59f1ebaadcb951d50ca0bb7b08",
+        "diagram_png_sha256": "e0460bea64f26c496a6d99f95c8e6de35ac66e7f5084cb380943e8bd419f7b48"
+      }
+    },
+    {
+      "scene_id": "scene_22b43cf8bc59",
+      "seed": 13909714621056121263,
+      "topology_family": "linear",
+      "difficulty": 5,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 38,
+        "edge_count": 37,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0263
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000011/scene.json",
+        "diagram_svg": "scenes/scene_000011/diagram.svg",
+        "diagram_png": "scenes/scene_000011/diagram.png",
+        "validation_json": "scenes/scene_000011/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "f9e510bc4659c889151cdc26607d661886a71bdd680dab596ea5607c593d839b",
+        "diagram_svg_sha256": "c143416c186c6e1b46af0819ac2e098a4c3c3674b7bb9bfec59398d993815d42",
+        "diagram_png_sha256": "6386b00dadd3e674726cc4ff7ad46b35899f26fb24bd82697c1b7f7867676600"
+      }
+    },
+    {
+      "scene_id": "scene_d530f8f9140c",
+      "seed": 16775053459257664123,
+      "topology_family": "multi_stage",
+      "difficulty": 3,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 15,
+        "edge_count": 15,
+        "source_count": 1,
+        "destination_count": 2,
+        "branch_count": 2,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0714
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000012/scene.json",
+        "diagram_svg": "scenes/scene_000012/diagram.svg",
+        "diagram_png": "scenes/scene_000012/diagram.png",
+        "validation_json": "scenes/scene_000012/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "b844a1a55db3786b6dbd06118a1e2e4350c79872c4d2b534ffad26642f8b0ac9",
+        "diagram_svg_sha256": "d5bd867f29f178bc3fa1a5bbb6c7f4f2c607ee3d05838a40179ab87551eb122f",
+        "diagram_png_sha256": "4ad2d64bcb9ab56fee899e6a04417ec3dc66b6151a21c8e67802372089aee805"
+      }
+    },
+    {
+      "scene_id": "scene_cf22d509b8e6",
+      "seed": 6379162278515630189,
+      "topology_family": "parallel_branching",
+      "difficulty": 3,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 16,
+        "edge_count": 15,
+        "source_count": 1,
+        "destination_count": 3,
+        "branch_count": 2,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0625
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000013/scene.json",
+        "diagram_svg": "scenes/scene_000013/diagram.svg",
+        "diagram_png": "scenes/scene_000013/diagram.png",
+        "validation_json": "scenes/scene_000013/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "7ee2993412add72f75c87d979c7259162c513122d825124c217b33a08d8f01bc",
+        "diagram_svg_sha256": "0dff584b184a94a5e38424a89ea180c9fdc3b34b4f1b36b86b1e5355a7122090",
+        "diagram_png_sha256": "8b11457ad1baf36a5bf087713d05507b80be5645aa984a08e4202c0cdeed0883"
+      }
+    },
+    {
+      "scene_id": "scene_36c3ed7239e1",
+      "seed": 15085618002459599127,
+      "topology_family": "converging",
+      "difficulty": 3,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 14,
+        "edge_count": 13,
+        "source_count": 2,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0714
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000014/scene.json",
+        "diagram_svg": "scenes/scene_000014/diagram.svg",
+        "diagram_png": "scenes/scene_000014/diagram.png",
+        "validation_json": "scenes/scene_000014/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "1a3c014df908524841b7bbc1d60a4744362a15e633adbb56dbd4e2f58a8aaabc",
+        "diagram_svg_sha256": "7ccd0ec319681422e1dbe96c40ad8abc5d8ceee4b5a374b4653a001f6cff7119",
+        "diagram_png_sha256": "f874b968b8930ca079c886801759bf4f7a4ab82b5000e5d0096c8d0dcdfce8ec"
+      }
+    },
+    {
+      "scene_id": "scene_3364db23ebcd",
+      "seed": 11441784562198690368,
+      "topology_family": "parallel_branching",
+      "difficulty": 1,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 7,
+        "edge_count": 6,
+        "source_count": 1,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.1429
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000015/scene.json",
+        "diagram_svg": "scenes/scene_000015/diagram.svg",
+        "diagram_png": "scenes/scene_000015/diagram.png",
+        "validation_json": "scenes/scene_000015/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "2dcd6d488b530a79efad341015a142f412cb8c73e1e7c3ce6f5666e41943400b",
+        "diagram_svg_sha256": "a6e0899284d88b2e45816efbe3b0b88a2f8b3136de99f642ee3a7d75ba804261",
+        "diagram_png_sha256": "de7fad95b346c429d90d33636c230a235618967344e5d523cf04cc8fb566194b"
+      }
+    },
+    {
+      "scene_id": "scene_e3bfe219785a",
+      "seed": 7425016036935452628,
+      "topology_family": "multi_stage",
+      "difficulty": 2,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 10,
+        "edge_count": 10,
+        "source_count": 1,
+        "destination_count": 2,
+        "branch_count": 2,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.1111
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000016/scene.json",
+        "diagram_svg": "scenes/scene_000016/diagram.svg",
+        "diagram_png": "scenes/scene_000016/diagram.png",
+        "validation_json": "scenes/scene_000016/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "64d4138e3c26c752e09a5a616a02f3a24623ff22dd0439bbec124571616fc25a",
+        "diagram_svg_sha256": "2c5c4727992b3291efa78e7530c0c3fcc93d600c4169d794756175691ba0755a",
+        "diagram_png_sha256": "3f5ad43504bd0e369678640ff86a49de7b002c21b786c5aca0f014b378334cb0"
+      }
+    },
+    {
+      "scene_id": "scene_c850c6a602d7",
+      "seed": 8315192494399991465,
+      "topology_family": "linear",
+      "difficulty": 1,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 7,
+        "edge_count": 6,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.1429
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000017/scene.json",
+        "diagram_svg": "scenes/scene_000017/diagram.svg",
+        "diagram_png": "scenes/scene_000017/diagram.png",
+        "validation_json": "scenes/scene_000017/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "55f455e4843febf8e5f1882d3a952918cdd95d63ffa43402b541cc4d876b650e",
+        "diagram_svg_sha256": "517a42fb4e077ee48da82bd9e09a2bf55fb9e69d7746d1f35d6ca0b368bf0075",
+        "diagram_png_sha256": "f252f0c7d6a3befaae7e25fdecec094d65710c2f22b49459e945da5645974d55"
+      }
+    },
+    {
+      "scene_id": "scene_e99e9b0ed271",
+      "seed": 4709022420029063485,
+      "topology_family": "recirculation",
+      "difficulty": 4,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 30,
+        "edge_count": 31,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 7,
+        "has_cycle": true,
+        "graph_density": 0.0356
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000018/scene.json",
+        "diagram_svg": "scenes/scene_000018/diagram.svg",
+        "diagram_png": "scenes/scene_000018/diagram.png",
+        "validation_json": "scenes/scene_000018/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "6ce368eb099d6c821af0d4fd2d7843de5e85554e312ef202c049d4bb3e44d1d5",
+        "diagram_svg_sha256": "5456709b6202d42f11bbed879a5e9a80250ab61afd1c3e2435024427143ab287",
+        "diagram_png_sha256": "bf29873baf614a98c35bc204192602bdb266f6cd7b8f77f1acba772b677014a7"
+      }
+    },
+    {
+      "scene_id": "scene_557231fa06c8",
+      "seed": 8069406302366045498,
+      "topology_family": "parallel_branching",
+      "difficulty": 2,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 8,
+        "edge_count": 7,
+        "source_count": 1,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.125
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000019/scene.json",
+        "diagram_svg": "scenes/scene_000019/diagram.svg",
+        "diagram_png": "scenes/scene_000019/diagram.png",
+        "validation_json": "scenes/scene_000019/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "a4d3ad65510b5de0a083660eb06da6ae71a9d0c8682f61a9a50d7d3ca1b19c48",
+        "diagram_svg_sha256": "efa29b76ea4d9f56c4f3bcb4d10a4edecb83561353fa5569559687ba29a759ab",
+        "diagram_png_sha256": "b94e8e81d65b05e873cdee46494f0922923e80d56b921091b8275a3afa9610fb"
+      }
+    },
+    {
+      "scene_id": "scene_d024a5298568",
+      "seed": 6071611286226583598,
+      "topology_family": "bypass",
+      "difficulty": 2,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 8,
+        "edge_count": 8,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 1,
+        "bypass_edge_count": 3,
+        "has_cycle": false,
+        "graph_density": 0.1429
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000020/scene.json",
+        "diagram_svg": "scenes/scene_000020/diagram.svg",
+        "diagram_png": "scenes/scene_000020/diagram.png",
+        "validation_json": "scenes/scene_000020/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "52e4daf749a42e9d241b5d2d5ec603408b2844033ac300ace02cc254e88be312",
+        "diagram_svg_sha256": "0bc7c1995623726933dd5ec7c5f7bed9b89f0c51394d533f96fa44e5f682d6a6",
+        "diagram_png_sha256": "a715e5e523d6e8bfc0901a64ae2cf20e6c243796122f83d168846dfe24b715f7"
+      }
+    },
+    {
+      "scene_id": "scene_aab9227c01bc",
+      "seed": 11159792800027565092,
+      "topology_family": "multi_stage",
+      "difficulty": 4,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 21,
+        "edge_count": 21,
+        "source_count": 3,
+        "destination_count": 3,
+        "branch_count": 3,
+        "bypass_edge_count": 2,
+        "has_cycle": false,
+        "graph_density": 0.05
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000021/scene.json",
+        "diagram_svg": "scenes/scene_000021/diagram.svg",
+        "diagram_png": "scenes/scene_000021/diagram.png",
+        "validation_json": "scenes/scene_000021/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "5d2b6f637ae409e87475f7d0c0e89421205eaec17618ecfcf772ef53b56415ad",
+        "diagram_svg_sha256": "35731bdab4cb3a675fcdb739669974861d516bf5b73c52cfa1d1bffd5838a16e",
+        "diagram_png_sha256": "9c4c6542b955487eb374aa56eafee80d201b76caf1b1a1901d0827123ba8da90"
+      }
+    },
+    {
+      "scene_id": "scene_1064dcc393a5",
+      "seed": 11956332878249901457,
+      "topology_family": "converging",
+      "difficulty": 5,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 41,
+        "edge_count": 40,
+        "source_count": 2,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0244
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000022/scene.json",
+        "diagram_svg": "scenes/scene_000022/diagram.svg",
+        "diagram_png": "scenes/scene_000022/diagram.png",
+        "validation_json": "scenes/scene_000022/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "0ed21e7138b497c42e468e8e7c6aa4bdacb671e54ba8c2c9a87a291772161542",
+        "diagram_svg_sha256": "c3145ec23eca6a7a9a47efa655f30cfa7dd8869b7399252d3c01709a90bc15d8",
+        "diagram_png_sha256": "79e9eb99f0db8e457654a2aeb824dc597e0b90102e7b36461e59b22f34d4a8a4"
+      }
+    },
+    {
+      "scene_id": "scene_d259756da7ca",
+      "seed": 2758963375483764386,
+      "topology_family": "linear",
+      "difficulty": 3,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 15,
+        "edge_count": 14,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0667
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000023/scene.json",
+        "diagram_svg": "scenes/scene_000023/diagram.svg",
+        "diagram_png": "scenes/scene_000023/diagram.png",
+        "validation_json": "scenes/scene_000023/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "e9bb43706594d49436294f4a1436a1b90237bbd3e3d7f8f232ddd849ed7067c4",
+        "diagram_svg_sha256": "dc10e34e3c15d166965b416ca8c625f95595e6cd5b63c9bc9df84f7a527b7af6",
+        "diagram_png_sha256": "d5fc335fca180ab596958d7f45aae5dcd62ee683f59c43182b19d92945145c92"
+      }
+    },
+    {
+      "scene_id": "scene_d3dcf991e7be",
+      "seed": 8553253477718833096,
+      "topology_family": "multi_stage",
+      "difficulty": 3,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 17,
+        "edge_count": 16,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 1,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0588
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000024/scene.json",
+        "diagram_svg": "scenes/scene_000024/diagram.svg",
+        "diagram_png": "scenes/scene_000024/diagram.png",
+        "validation_json": "scenes/scene_000024/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "872893d933d3df737f6b0ff0a49c41760c5dc4f4f5bebbef8237aa8a2363e629",
+        "diagram_svg_sha256": "0ac6f6db118b0947aa6dcb705baa88b7b8dd6598eddb3b70b50e136c29fb7319",
+        "diagram_png_sha256": "c9ba4afd02772bb6801d1dc048c999747ce7272cba935f1b71dd613660f09521"
+      }
+    },
+    {
+      "scene_id": "scene_3ffd7be4ae4a",
+      "seed": 3137048333945434829,
+      "topology_family": "linear",
+      "difficulty": 1,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 7,
+        "edge_count": 6,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.1429
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000025/scene.json",
+        "diagram_svg": "scenes/scene_000025/diagram.svg",
+        "diagram_png": "scenes/scene_000025/diagram.png",
+        "validation_json": "scenes/scene_000025/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "3703c5313e6f68a9b1056843780c6386c229bd4743318548f376bbef1554fdb7",
+        "diagram_svg_sha256": "35472edf12236e7fb946ac40e97e86a3f9c8b33d9ac08aec881a1adf2c0fc4e2",
+        "diagram_png_sha256": "51a1f0199849e0d55fca3b4fbdb062a63180cbe68b7091fcd525d37d81df5f06"
+      }
+    },
+    {
+      "scene_id": "scene_013f57df33ea",
+      "seed": 3785149336516611858,
+      "topology_family": "parallel_branching",
+      "difficulty": 3,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 19,
+        "edge_count": 18,
+        "source_count": 1,
+        "destination_count": 3,
+        "branch_count": 2,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0526
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000026/scene.json",
+        "diagram_svg": "scenes/scene_000026/diagram.svg",
+        "diagram_png": "scenes/scene_000026/diagram.png",
+        "validation_json": "scenes/scene_000026/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "48a8395d0b5e94f08e521c7130c53eb215f18e94601e8e3f50ae848dfda98f1d",
+        "diagram_svg_sha256": "500cfe627339dc601e289dfd0d2b7bd677c55a1a5c2a129dc936f930146d0c20",
+        "diagram_png_sha256": "a25ce4989af221522a5e0c889f2597482958af9fd21952f4874514bc31f40eec"
+      }
+    },
+    {
+      "scene_id": "scene_147769db7449",
+      "seed": 16465114179442036028,
+      "topology_family": "converging",
+      "difficulty": 4,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 26,
+        "edge_count": 25,
+        "source_count": 3,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0385
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000027/scene.json",
+        "diagram_svg": "scenes/scene_000027/diagram.svg",
+        "diagram_png": "scenes/scene_000027/diagram.png",
+        "validation_json": "scenes/scene_000027/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "b9ff5a0052c32d496119e869e37d122f6c2389b7e3223a6d29a1006c6788b3cf",
+        "diagram_svg_sha256": "8efee701de8c524f0e59520609e937815da43508804a8bf249bb8f83fff75397",
+        "diagram_png_sha256": "5b38bba2954b09261196043edf87d21da8c557486602e8b0fe3e92f92cff08c4"
+      }
+    },
+    {
+      "scene_id": "scene_5d3835f3ec20",
+      "seed": 11748041028132684899,
+      "topology_family": "recirculation",
+      "difficulty": 2,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 9,
+        "edge_count": 9,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 1,
+        "bypass_edge_count": 2,
+        "has_cycle": true,
+        "graph_density": 0.125
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000028/scene.json",
+        "diagram_svg": "scenes/scene_000028/diagram.svg",
+        "diagram_png": "scenes/scene_000028/diagram.png",
+        "validation_json": "scenes/scene_000028/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "425c7ba336e1f7dde73f9eb0ea3eab75d5a424dade25c2bfefe78f3d03ba4f77",
+        "diagram_svg_sha256": "6ebbd06c6ceb5fd794c434bd7a17c057b45ff93c01f30e44f4944991fb0844aa",
+        "diagram_png_sha256": "f5cdc4ad30d0499a033002d79cc3d7795a75e1799856a435fd8b92e70cc6b8b2"
+      }
+    },
+    {
+      "scene_id": "scene_644ad3d3703c",
+      "seed": 3825825892689743458,
+      "topology_family": "linear",
+      "difficulty": 4,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 30,
+        "edge_count": 29,
+        "source_count": 1,
+        "destination_count": 1,
+        "branch_count": 0,
+        "bypass_edge_count": 0,
+        "has_cycle": false,
+        "graph_density": 0.0333
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000029/scene.json",
+        "diagram_svg": "scenes/scene_000029/diagram.svg",
+        "diagram_png": "scenes/scene_000029/diagram.png",
+        "validation_json": "scenes/scene_000029/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "ada7da2435c6944e07d2e5a65f38518da48a8ba16fa402cac0dc26051e77e0a4",
+        "diagram_svg_sha256": "514a550e0d299fcc4d7483670bcc60ba9fba940d5e2a35085456e39ebd9826c8",
+        "diagram_png_sha256": "e53e0b6d11ae3be64c8d055bdce9c1c663c081001e53bc281c1cb27462936ee4"
+      }
+    },
+    {
+      "scene_id": "scene_2e23b027dfd0",
+      "seed": 9382314262258302282,
+      "topology_family": "bypass",
+      "difficulty": 5,
+      "theme": "engineering",
+      "structural_metrics": {
+        "node_count": 31,
+        "edge_count": 32,
+        "source_count": 2,
+        "destination_count": 2,
+        "branch_count": 2,
+        "bypass_edge_count": 8,
+        "has_cycle": false,
+        "graph_density": 0.0344
+      },
+      "relative_paths": {
+        "scene_json": "scenes/scene_000030/scene.json",
+        "diagram_svg": "scenes/scene_000030/diagram.svg",
+        "diagram_png": "scenes/scene_000030/diagram.png",
+        "validation_json": "scenes/scene_000030/validation.json"
+      },
+      "checksums": {
+        "scene_json_sha256": "9f75a6663ecfea9c76508eb2871a56a5899d4dc6db283057be340cd907591a52",
+        "diagram_svg_sha256": "6a1afc6037ba451e60874d91673967301e9bd2e139d473f1b044ea9fb7b32e1f",
+        "diagram_png_sha256": "980d65068efda9794e6dc48e5de40654e7922104709ae4c9b4212bec3f237860"
+      }
+    }
+  ]
+}

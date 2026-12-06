@@ -1,0 +1,81 @@
+{
+  "benchmark_dataset_id": "bmk_29aaaa2aa774",
+  "source_scenes_dataset_id": "ds_b0c206b6a40c",
+  "master_seed": 42,
+  "checksums": {
+    "tasks_jsonl_sha256": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+    "model_tasks_jsonl_sha256": "d097a6a4d0873f6e49f130dcd8d63ef2237afb86c2eceb61fc0465b4268f290c"
+  },
+  "unique_scenes": 30,
+  "candidate_accounting": {
+    "enumerated_candidates": 1558,
+    "ineligible_candidates": 826,
+    "duplicate_candidates": 0,
+    "attempted_validation": 1558,
+    "validation_failures": 0,
+    "eligible_unselected_candidates": 1258,
+    "accepted_tasks": 300,
+    "pre_selection_solver_agreed": 1558,
+    "pre_selection_solver_total": 1558,
+    "exported_solver_agreed": 300,
+    "exported_solver_total": 300
+  },
+  "question_family_distribution": {
+    "alternative_routing": 8,
+    "component_counting": 44,
+    "critical_component": 23,
+    "direct_connectivity": 44,
+    "directed_cycle_detection": 15,
+    "multi_hop_path": 39,
+    "operational_reachability": 22,
+    "physical_reachability": 44,
+    "state_recognition": 43,
+    "unique_shortest_path": 12,
+    "upstream_dependency": 6
+  },
+  "difficulty_distribution": {
+    "1": 39,
+    "2": 55,
+    "3": 50,
+    "4": 71,
+    "5": 85
+  },
+  "topology_distribution": {
+    "bypass": 59,
+    "converging": 65,
+    "linear": 27,
+    "multi_stage": 55,
+    "parallel_branching": 39,
+    "recirculation": 55
+  },
+  "twin_dataset_id": "twins_ffaf547f9d0c",
+  "twin_checksums": {
+    "pairs_jsonl_sha256": "ffaf547f9d0c806e24dd56f19c98b3362d266ba6bc67f93aa929846cb4921162",
+    "tasks_jsonl_sha256": "e5e241c135457a46744e7b05e84bf17e716a4f5860cccf265bf0a219109b51b1",
+    "model_tasks_jsonl_sha256": "31147f5a67cb3fce4e6ea3d20ba8c0c21f75827006578526daf8f1bda81e13a5"
+  },
+  "twin_accounting": {
+    "attempted_intervention_candidates": 856,
+    "rejected_candidates": 26,
+    "rejection_reasons": {
+      "solver_failure_or_ineligible_twin": 26
+    },
+    "accepted_pairs": 100,
+    "unique_source_scenes": 24
+  },
+  "twin_category_distribution": {
+    "answer_changing_semantic": 50,
+    "answer_preserving_semantic": 20,
+    "appearance_only": 30
+  },
+  "twin_operator_distribution": {
+    "bypass_availability": 14,
+    "direction_reversal": 18,
+    "font_scale": 8,
+    "pump_state": 19,
+    "stroke_weight": 8,
+    "theme_blueprint": 7,
+    "theme_monochrome": 7,
+    "valve_state": 19
+  }
+}

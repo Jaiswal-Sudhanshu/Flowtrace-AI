@@ -1,0 +1,127 @@
+{
+  "pair_metrics": {
+    "total_pairs": 20,
+    "evaluated_predictions": 33,
+    "missing_response_count": 0,
+    "api_error_count": 0,
+    "parse_error_count": 0,
+    "baseline_accuracy": {
+      "numerator": 1,
+      "denominator": 13,
+      "value": 0.0769
+    },
+    "semantic_twin_accuracy": {
+      "numerator": 1,
+      "denominator": 16,
+      "value": 0.0625
+    },
+    "joint_pair_accuracy": {
+      "numerator": 1,
+      "denominator": 20,
+      "value": 0.05
+    },
+    "conditional_counterfactual_accuracy": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "appearance_robustness": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null
+    },
+    "answer_preserving_consistency": {
+      "numerator": 12,
+      "denominator": 12,
+      "value": 1.0
+    },
+    "semantic_answer_change_rate": {
+      "numerator": 0,
+      "denominator": 8,
+      "value": 0.0
+    },
+    "semantic_correct_change_rate": {
+      "numerator": 0,
+      "denominator": 8,
+      "value": 0.0
+    }
+  },
+  "incomplete_pair_count": 0,
+  "incorrect_answer_persistence_rate": {
+    "numerator": 1,
+    "denominator": 1,
+    "value": 1.0
+  },
+  "answer_preserving_control_accuracy": {
+    "numerator": 1,
+    "denominator": 8,
+    "value": 0.125
+  },
+  "by_category": {
+    "answer_changing_semantic": {
+      "numerator": 0,
+      "denominator": 8,
+      "value": 0.0
+    },
+    "answer_preserving_semantic": {
+      "numerator": 1,
+      "denominator": 8,
+      "value": 0.125
+    },
+    "appearance_only": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    }
+  },
+  "by_operator": {
+    "bypass_availability": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    },
+    "direction_reversal": {
+      "numerator": 1,
+      "denominator": 4,
+      "value": 0.25
+    },
+    "font_scale": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "pump_state": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    },
+    "stroke_weight": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "theme_blueprint": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "theme_monochrome": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "valve_state": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    }
+  },
+  "pair_joint_ci": {
+    "estimate": 0.05,
+    "ci_lower": 0.0,
+    "ci_upper": 0.15,
+    "cluster_count": 20,
+    "bootstrap_resamples": 500,
+    "cluster_unit": "pair"
+  }
+}

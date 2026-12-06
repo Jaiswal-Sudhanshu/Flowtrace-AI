@@ -1,0 +1,5 @@
+# Visual Artifacts & Browser Screenshot Status
+
+- **Automated Chrome Screenshot Capture Unavailable**: Automated browser DOM screenshot capture (`chrome_devtools`) could not execute in this environment because Chrome's remote debugging `DevToolsActivePort` was unavailable (`Could not find DevToolsActivePort`).
+- **Real Render & Twin Diff Artifacts**: Representative generated industrial schematics (`benchmark_scene_000001.png`, `benchmark_scene_000006.png`), the multi-scene `phase02_contact_sheet.png`, and counterfactual visual-diff triples (`sample_twin_original.png`, `sample_twin_modified.png`, `sample_twin_diff_mask.png`) are included directly under [`submission/sample_outputs/`](../sample_outputs/).
+- **Live HTTP Endpoint & Production Bundle Verified**: `vite build` (`dist/index.html`, CSS/JS bundles) and FastAPI HTTP responses across `/`, `/api/overview`, `/api/datasets/...`, `/api/twins/search`, `/api/validation/mutation`, `/api/experiments`, and `/api/playground/simulate` were directly verified.

@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #0A0A0B;
+    color: #E4E4E7;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Subtle precision schematic micro-grid */
+.schematic-grid {
+  background-image:
+    linear-gradient(to right, rgba(228, 228, 231, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(228, 228, 231, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Neutral carbon scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}

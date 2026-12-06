@@ -1,0 +1,363 @@
+{
+  "project": {
+    "name": "FlowTrace AI",
+    "tagline": "Seeing is not understanding.",
+    "track": "Innodata AI Hackathon \u2014 Track 2: Visual Problem & Model Evaluation",
+    "version": "0.1.0",
+    "license": "MIT",
+    "scope_disclaimer": "Simplified directed industrial connectivity benchmark; not a certified industrial control system or physical hydraulic simulator."
+  },
+  "scenes": {
+    "dataset_id": "ds_b0c206b6a40c",
+    "artifact": "datasets/phase02_demo/manifest.json",
+    "generated_scene_count": 30,
+    "rejected_scene_attempts": 0,
+    "avg_components": 19.13,
+    "avg_edges": 18.77,
+    "topology_families_count": 6,
+    "topology_distribution": {
+      "bypass": 5,
+      "converging": 5,
+      "linear": 5,
+      "multi_stage": 5,
+      "parallel_branching": 5,
+      "recirculation": 5
+    },
+    "difficulty_levels": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "difficulty_distribution": {
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6
+    }
+  },
+  "benchmark": {
+    "dataset_id": "bmk_29aaaa2aa774",
+    "artifact_manifest": "datasets/phase03_benchmark/manifest.json",
+    "artifact_generation_report": "datasets/phase03_benchmark/generation_report.json",
+    "artifact_validation_report": "datasets/phase03_benchmark/validation_report.json",
+    "accepted_benchmark_task_count": 300,
+    "unique_scenes_referenced": 30,
+    "question_family_count": 11,
+    "question_family_distribution": {
+      "alternative_routing": 8,
+      "component_counting": 44,
+      "critical_component": 23,
+      "direct_connectivity": 44,
+      "directed_cycle_detection": 15,
+      "multi_hop_path": 39,
+      "operational_reachability": 22,
+      "physical_reachability": 44,
+      "state_recognition": 43,
+      "unique_shortest_path": 12,
+      "upstream_dependency": 6
+    },
+    "difficulty_distribution": {
+      "1": 39,
+      "2": 55,
+      "3": 50,
+      "4": 71,
+      "5": 85
+    },
+    "topology_distribution": {
+      "bypass": 59,
+      "converging": 65,
+      "linear": 27,
+      "multi_stage": 55,
+      "parallel_branching": 39,
+      "recirculation": 55
+    },
+    "candidate_accounting": {
+      "enumerated_candidates": 1558,
+      "ineligible_candidates": 826,
+      "duplicate_candidates": 0,
+      "attempted_validation": 1558,
+      "validation_failures": 0,
+      "eligible_unselected_candidates": 1258,
+      "accepted_tasks": 300,
+      "pre_selection_solver_agreed": 1558,
+      "pre_selection_solver_total": 1558,
+      "exported_solver_agreed": 300,
+      "exported_solver_total": 300
+    },
+    "checksums": {
+      "tasks_jsonl_sha256": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+      "model_tasks_jsonl_sha256": "d097a6a4d0873f6e49f130dcd8d63ef2237afb86c2eceb61fc0465b4268f290c"
+    },
+    "solver_agreement": {
+      "pre_selection_numerator": 1558,
+      "pre_selection_denominator": 1558,
+      "pre_selection_rate": 1.0,
+      "exported_numerator": 300,
+      "exported_denominator": 300,
+      "exported_disagreements": 0
+    },
+    "validation_passed": true,
+    "valid_tasks": 300,
+    "invalid_tasks": 0
+  },
+  "counterfactual_twins": {
+    "dataset_id": "twins_ffaf547f9d0c",
+    "artifact_manifest": "datasets/phase04_twins/manifest.json",
+    "artifact_generation_report": "datasets/phase04_twins/generation_report.json",
+    "artifact_validation_report": "datasets/phase04_twins/validation_report.json",
+    "accepted_counterfactual_pair_count": 100,
+    "unique_source_scenes": 24,
+    "attempted_candidates": 856,
+    "rejected_candidates": 26,
+    "rejection_reasons": {
+      "solver_failure_or_ineligible_twin": 26
+    },
+    "pair_category_distribution": {
+      "answer_changing_semantic": 50,
+      "answer_preserving_semantic": 20,
+      "appearance_only": 30
+    },
+    "intervention_operator_distribution": {
+      "bypass_availability": 14,
+      "direction_reversal": 18,
+      "font_scale": 8,
+      "pump_state": 19,
+      "stroke_weight": 8,
+      "theme_blueprint": 7,
+      "theme_monochrome": 7,
+      "valve_state": 19
+    },
+    "validation_passed": true,
+    "valid_pairs": 100,
+    "invalid_pairs": 0,
+    "solver_disagreement_count": 0,
+    "checksums": {
+      "pairs_jsonl_sha256": "ffaf547f9d0c806e24dd56f19c98b3362d266ba6bc67f93aa929846cb4921162",
+      "tasks_jsonl_sha256": "e5e241c135457a46744e7b05e84bf17e716a4f5860cccf265bf0a219109b51b1",
+      "model_tasks_jsonl_sha256": "31147f5a67cb3fce4e6ea3d20ba8c0c21f75827006578526daf8f1bda81e13a5"
+    }
+  },
+  "mutation_testing": {
+    "artifact": "reports/final_mutation_report.json",
+    "dataset_id": "twins_ffaf547f9d0c",
+    "total_experiments": 69,
+    "applicable_mutation_count": 57,
+    "killed_mutations": 57,
+    "surviving_mutations": 0,
+    "equivalent_mutations": 2,
+    "execution_errors": 0,
+    "mutation_score": 1.0,
+    "control_count": 10,
+    "control_false_rejections": 0,
+    "valid_control_false_rejection_rate": 0.0,
+    "category_breakdown": {
+      "ground_truth": {
+        "killed": 13
+      },
+      "graph": {
+        "killed": 15,
+        "equivalent": 2
+      },
+      "rendering": {
+        "killed": 12
+      },
+      "twin_integrity": {
+        "killed": 12
+      },
+      "solver": {
+        "killed": 5
+      },
+      "control": {
+        "killed": 10
+      }
+    }
+  },
+  "verification_and_build": {
+    "backend_pytest": {
+      "command": "python -m pytest -q",
+      "passed": 94,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 1,
+      "duration_seconds": 268.1,
+      "artifact": "docs/BUILD_LOG.md"
+    },
+    "linter": {
+      "command": "python -m ruff check .",
+      "status": "All checks passed!"
+    },
+    "frontend_production_build": {
+      "command": "cd frontend && npm run typecheck && npm run build",
+      "typecheck_status": "passed",
+      "bundle_status": "built_prior_to_app_control_block_and_served_on_port_18123",
+      "latest_rebuild_note": "npm run typecheck passes (0 errors). Latest vite re-run hit Windows Application Control ERR_DLOPEN_FAILED on rollup.win32-x64-msvc.node; existing built frontend/dist/ bundle remains intact and verified serving 200 OK via FastAPI.",
+      "vite_version": "6.4.6",
+      "build_seconds": 3.46,
+      "bundle_outputs": [
+        "frontend/dist/index.html (0.83 kB)",
+        "frontend/dist/assets/index-WvjAodgK.css (20.88 kB)",
+        "frontend/dist/assets/index-CykJ8wjY.js (731.17 kB)"
+      ]
+    },
+    "docker": {
+      "config_validation": "docker compose config --no-interpolate (exit 0)",
+      "daemon_status": "unavailable_on_host",
+      "blocker": "Docker Desktop Linux engine pipe //./pipe/dockerDesktopLinuxEngine unavailable during local build."
+    }
+  },
+  "model_evaluation": {
+    "sqlite_artifact": "experiments/flowtrace.db",
+    "successful_live_experiments": [
+      {
+        "experiment_id": "exp_708d813ce451",
+        "artifact": "reports/stage_a_gemini_live/experiment_summary.json",
+        "classification": "Stage A smoke test (n=5)",
+        "provider": "gemini",
+        "requested_model": "gemini-3.5-flash-lite",
+        "returned_model": "gemini-3.5-flash-lite",
+        "dataset_id": "bmk_29aaaa2aa774",
+        "mode": "image",
+        "requests_attempted": 5,
+        "requests_succeeded": 5,
+        "requests_failed": 0,
+        "valid_accuracy": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8
+        },
+        "end_to_end_accuracy": {
+          "numerator": 4,
+          "denominator": 5,
+          "value": 0.8
+        },
+        "completion_rate": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "question_only_accuracy": null,
+        "visual_grounding_gain_pp": null,
+        "counterfactual_metrics": null,
+        "mean_latency_ms": 2908.3,
+        "total_input_tokens": 6598,
+        "total_output_tokens": 61,
+        "estimated_cost_usd": null,
+        "by_question_family": {
+          "alternative_routing": {
+            "image": {
+              "numerator": 1,
+              "denominator": 1,
+              "value": 1.0
+            }
+          },
+          "component_counting": {
+            "image": {
+              "numerator": 1,
+              "denominator": 1,
+              "value": 1.0
+            }
+          },
+          "multi_hop_path": {
+            "image": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0.0
+            }
+          },
+          "operational_reachability": {
+            "image": {
+              "numerator": 1,
+              "denominator": 1,
+              "value": 1.0
+            }
+          },
+          "state_recognition": {
+            "image": {
+              "numerator": 1,
+              "denominator": 1,
+              "value": 1.0
+            }
+          }
+        },
+        "failure_counts": {
+          "multi_hop_path_error": 1
+        },
+        "representative_failures": [
+          {
+            "experiment_id": "exp_708d813ce451",
+            "task_id": "ft_2028a84ddcad62",
+            "pair_id": null,
+            "evaluation_mode": "image",
+            "image_path": "images/scene_000001.png",
+            "question": "What is the minimum number of pipeline connections required to reach destination tank T02 from source tank T01 through operational components? Answer with an integer or \"UNREACHABLE\".",
+            "reference_answer": 5,
+            "twin_reference_answer": null,
+            "raw_response": "```json\n{\"answer\": 7}\n```",
+            "parsed_answer": 7,
+            "twin_raw_response": null,
+            "twin_parsed_answer": null,
+            "question_family": "multi_hop_path",
+            "scene_difficulty": 1,
+            "topology_family": "bypass",
+            "pair_category": null,
+            "intervention_operator": null,
+            "status": "incorrect",
+            "failure_category": "multi_hop_path_error",
+            "error_reason": null
+          }
+        ]
+      }
+    ],
+    "failed_or_blocked_live_probes": [
+      {
+        "experiment_id": "exp_65c4ee542078",
+        "provider": "gemini",
+        "requested_model": "gemini-2.5-flash",
+        "requests_attempted": 5,
+        "requests_succeeded": 0,
+        "requests_failed": 5,
+        "blocker": "HTTP 404 NOT_FOUND: model retired for new API keys; Google recommended gemini-3.5-flash-lite."
+      },
+      {
+        "experiment_id": "exp_58b2a390dff0",
+        "artifact": "reports/stage_a_live/experiment_summary.json",
+        "provider": "anthropic",
+        "requested_model": "claude-sonnet-4-20250514",
+        "requests_attempted": 5,
+        "requests_succeeded": 0,
+        "requests_failed": 5,
+        "blocker": "HTTP 403 PermissionDeniedError: API token lacks entitlement for claude-sonnet-4-20250514."
+      },
+      {
+        "provider": "openai",
+        "requested_model": null,
+        "requests_attempted": 0,
+        "blocker": "OPENAI_API_KEY not configured."
+      }
+    ],
+    "mock_infrastructure_checks": [
+      {
+        "experiment_id": "mock_93b073dd4329",
+        "artifact": "reports/mock_evaluation/experiment_summary.json",
+        "note": "Deterministic placeholder responses for schema/pipeline testing only; not model evidence."
+      },
+      {
+        "experiment_id": "mock_775dbe689701",
+        "artifact": "reports/mock_twin_evaluation/experiment_summary.json",
+        "note": "Deterministic placeholder responses for twin pipeline testing only; not model evidence."
+      }
+    ]
+  },
+  "known_limitations": [
+    "Simplified directed connectivity reasoning rather than certified P&ID or hydraulic simulation.",
+    "Structural difficulty L1-L5 and complexity metadata are deterministic graph proxies, not human cognitive benchmarks.",
+    "Live model results currently comprise a n=5 Gemini Stage A smoke test; Stage B (20 matched tasks x 2 modes) and Stage C (15 twin pairs) remain unexecuted pending explicit API authorization.",
+    "Anthropic claude-sonnet-4-20250514 blocked on HTTP 403 token permission; OpenAI key unset.",
+    "Docker Desktop daemon was unavailable on the local Windows build host.",
+    "Headless Chrome DevToolsActivePort was unavailable locally, so automated browser DOM screenshots were not captured.",
+    "Minor font sub-pixel antialiasing differences can occur between Windows host fonts and Linux container fonts-dejavu-core."
+  ]
+}

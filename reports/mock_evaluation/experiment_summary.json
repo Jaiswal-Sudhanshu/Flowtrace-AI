@@ -1,0 +1,810 @@
+{
+  "experiment": {
+    "experiment_id": "mock_93b073dd4329",
+    "execution_kind": "mock",
+    "provider": "mock",
+    "requested_model": "mock-vision-v1",
+    "returned_model": "mock-vision-v1-mock",
+    "dataset_id": "bmk_29aaaa2aa774",
+    "dataset_kind": "benchmark",
+    "dataset_checksum": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+    "modes": [
+      "image",
+      "question_only"
+    ],
+    "prompt_version": "flowtrace_eval_v1.0",
+    "prompt_hash": "2b951a410e837c3a",
+    "sampling_seed": 42,
+    "status": "completed",
+    "created_at_utc": "2026-12-05T18:02:42.485073+00:00",
+    "updated_at_utc": "2026-12-05T18:02:42.652551+00:00",
+    "requests_attempted": 40,
+    "requests_succeeded": 40,
+    "requests_failed": 0,
+    "retries_used": 0,
+    "total_input_tokens": 3700,
+    "total_output_tokens": 480,
+    "estimated_cost_usd": null
+  },
+  "sampling_config": {
+    "dataset_path": "datasets/phase03_benchmark",
+    "dataset_kind": "benchmark",
+    "dataset_id": "bmk_29aaaa2aa774",
+    "dataset_checksum": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+    "seed": 42,
+    "count": 20,
+    "strategy": "balanced",
+    "question_families": [],
+    "difficulties": [],
+    "topologies": [],
+    "answer_types": [],
+    "pair_categories": [],
+    "intervention_operators": [],
+    "selected_task_ids": [
+      "ft_a1510bd614c15d",
+      "ft_e86f9e0fa41e2f",
+      "ft_42d14149f5b57b",
+      "ft_431cf8e33b42d0",
+      "ft_8acc6990d287ad",
+      "ft_9eae365dd1c35f",
+      "ft_2e7398e7dfe277",
+      "ft_3cf2ead48f5e0d",
+      "ft_173b903483edc5",
+      "ft_e2a8f6b537b1cc",
+      "ft_cef7c430da7b79",
+      "ft_3db2c44187285e",
+      "ft_c31916d992364e",
+      "ft_308acadca32f5d",
+      "ft_d57fba52f0b2ef",
+      "ft_cb325388b15736",
+      "ft_dea6d6cd5ee96e",
+      "ft_c1eea01af4744c",
+      "ft_153392c4a91cfd",
+      "ft_12ebc3932c0b16"
+    ],
+    "selected_pair_ids": []
+  },
+  "mode_summaries": {
+    "image": {
+      "mode": "image",
+      "total_attempted": 20,
+      "valid_completed": 20,
+      "correct_count": 5,
+      "incorrect_count": 15,
+      "invalid_format_count": 0,
+      "api_failure_count": 0,
+      "timeout_count": 0,
+      "rate_limit_count": 0,
+      "skipped_count": 0,
+      "valid_accuracy": {
+        "numerator": 5,
+        "denominator": 20,
+        "value": 0.25
+      },
+      "end_to_end_accuracy": {
+        "numerator": 5,
+        "denominator": 20,
+        "value": 0.25
+      },
+      "completion_rate": {
+        "numerator": 20,
+        "denominator": 20,
+        "value": 1.0
+      },
+      "invalid_response_rate": {
+        "numerator": 0,
+        "denominator": 20,
+        "value": 0.0
+      },
+      "api_failure_rate": {
+        "numerator": 0,
+        "denominator": 20,
+        "value": 0.0
+      },
+      "macro_family_accuracy": 0.2,
+      "mean_latency_ms": 1.5,
+      "median_latency_ms": 1.5,
+      "total_input_tokens": 2400,
+      "total_output_tokens": 240,
+      "estimated_cost_usd": null,
+      "accuracy_ci": {
+        "estimate": 0.25,
+        "ci_lower": 0.0909,
+        "ci_upper": 0.45,
+        "cluster_count": 15,
+        "bootstrap_resamples": 500,
+        "cluster_unit": "scene"
+      }
+    },
+    "question_only": {
+      "mode": "question_only",
+      "total_attempted": 20,
+      "valid_completed": 20,
+      "correct_count": 5,
+      "incorrect_count": 15,
+      "invalid_format_count": 0,
+      "api_failure_count": 0,
+      "timeout_count": 0,
+      "rate_limit_count": 0,
+      "skipped_count": 0,
+      "valid_accuracy": {
+        "numerator": 5,
+        "denominator": 20,
+        "value": 0.25
+      },
+      "end_to_end_accuracy": {
+        "numerator": 5,
+        "denominator": 20,
+        "value": 0.25
+      },
+      "completion_rate": {
+        "numerator": 20,
+        "denominator": 20,
+        "value": 1.0
+      },
+      "invalid_response_rate": {
+        "numerator": 0,
+        "denominator": 20,
+        "value": 0.0
+      },
+      "api_failure_rate": {
+        "numerator": 0,
+        "denominator": 20,
+        "value": 0.0
+      },
+      "macro_family_accuracy": 0.2,
+      "mean_latency_ms": 1.5,
+      "median_latency_ms": 1.5,
+      "total_input_tokens": 1300,
+      "total_output_tokens": 240,
+      "estimated_cost_usd": null,
+      "accuracy_ci": {
+        "estimate": 0.25,
+        "ci_lower": 0.0909,
+        "ci_upper": 0.45,
+        "cluster_count": 15,
+        "bootstrap_resamples": 500,
+        "cluster_unit": "scene"
+      }
+    }
+  },
+  "ablation": {
+    "matched_task_count": 20,
+    "matched_valid_both": 20,
+    "image_only_correct": 0,
+    "question_only_correct": 0,
+    "both_correct": 5,
+    "neither_correct": 15,
+    "image_accuracy": {
+      "numerator": 5,
+      "denominator": 20,
+      "value": 0.25
+    },
+    "question_only_accuracy": {
+      "numerator": 5,
+      "denominator": 20,
+      "value": 0.25
+    },
+    "visual_grounding_gain_pp": 0.0,
+    "gain_ci_pp": {
+      "estimate": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "cluster_count": 15,
+      "bootstrap_resamples": 500,
+      "cluster_unit": "scene"
+    },
+    "incomplete_or_failed_count": 0
+  },
+  "counterfactual": null,
+  "by_question_family": {
+    "alternative_routing": {
+      "image": {
+        "numerator": 2,
+        "denominator": 5,
+        "value": 0.4
+      },
+      "question_only": {
+        "numerator": 2,
+        "denominator": 5,
+        "value": 0.4
+      }
+    },
+    "component_counting": {
+      "image": {
+        "numerator": 3,
+        "denominator": 5,
+        "value": 0.6
+      },
+      "question_only": {
+        "numerator": 3,
+        "denominator": 5,
+        "value": 0.6
+      }
+    },
+    "critical_component": {
+      "image": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "question_only": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      }
+    },
+    "direct_connectivity": {
+      "image": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "question_only": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      }
+    },
+    "directed_cycle_detection": {
+      "image": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0
+      },
+      "question_only": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0
+      }
+    }
+  },
+  "by_difficulty": {
+    "L1": {
+      "image": {
+        "numerator": 1,
+        "denominator": 5,
+        "value": 0.2
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 5,
+        "value": 0.2
+      }
+    },
+    "L2": {
+      "image": {
+        "numerator": 2,
+        "denominator": 4,
+        "value": 0.5
+      },
+      "question_only": {
+        "numerator": 2,
+        "denominator": 4,
+        "value": 0.5
+      }
+    },
+    "L3": {
+      "image": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      }
+    },
+    "L4": {
+      "image": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "question_only": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      }
+    },
+    "L5": {
+      "image": {
+        "numerator": 1,
+        "denominator": 3,
+        "value": 0.3333
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 3,
+        "value": 0.3333
+      }
+    }
+  },
+  "by_topology": {
+    "bypass": {
+      "image": {
+        "numerator": 1,
+        "denominator": 8,
+        "value": 0.125
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 8,
+        "value": 0.125
+      }
+    },
+    "converging": {
+      "image": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0
+      },
+      "question_only": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0.0
+      }
+    },
+    "multi_stage": {
+      "image": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      }
+    },
+    "parallel_branching": {
+      "image": {
+        "numerator": 1,
+        "denominator": 3,
+        "value": 0.3333
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 3,
+        "value": 0.3333
+      }
+    },
+    "recirculation": {
+      "image": {
+        "numerator": 2,
+        "denominator": 3,
+        "value": 0.6667
+      },
+      "question_only": {
+        "numerator": 2,
+        "denominator": 3,
+        "value": 0.6667
+      }
+    }
+  },
+  "by_answer_type": {
+    "boolean": {
+      "image": {
+        "numerator": 2,
+        "denominator": 6,
+        "value": 0.3333
+      },
+      "question_only": {
+        "numerator": 2,
+        "denominator": 6,
+        "value": 0.3333
+      }
+    },
+    "component_set": {
+      "image": {
+        "numerator": 0,
+        "denominator": 9,
+        "value": 0.0
+      },
+      "question_only": {
+        "numerator": 0,
+        "denominator": 9,
+        "value": 0.0
+      }
+    },
+    "integer": {
+      "image": {
+        "numerator": 3,
+        "denominator": 5,
+        "value": 0.6
+      },
+      "question_only": {
+        "numerator": 3,
+        "denominator": 5,
+        "value": 0.6
+      }
+    }
+  },
+  "by_complexity_depth": {
+    "depth_1_2": {
+      "image": {
+        "numerator": 3,
+        "denominator": 11,
+        "value": 0.2727
+      },
+      "question_only": {
+        "numerator": 3,
+        "denominator": 11,
+        "value": 0.2727
+      }
+    },
+    "depth_3_4": {
+      "image": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25
+      }
+    },
+    "depth_5_plus": {
+      "image": {
+        "numerator": 1,
+        "denominator": 5,
+        "value": 0.2
+      },
+      "question_only": {
+        "numerator": 1,
+        "denominator": 5,
+        "value": 0.2
+      }
+    }
+  },
+  "failure_counts": {
+    "alternative_route_error": 6,
+    "component_counting_error": 4,
+    "critical_component_error": 8,
+    "direct_connectivity_error": 10,
+    "directed_cycle_detection_error": 2
+  },
+  "representative_failures": [
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_12ebc3932c0b16",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000004.png",
+      "question": "Ignoring component operating states, does the depicted pipeline network contain at least one directed cycle (recirculation loop)?",
+      "reference_answer": false,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": true}",
+      "parsed_answer": true,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "directed_cycle_detection",
+      "scene_difficulty": 1,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "directed_cycle_detection_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_12ebc3932c0b16",
+      "pair_id": null,
+      "evaluation_mode": "question_only",
+      "image_path": "images/scene_000004.png",
+      "question": "Ignoring component operating states, does the depicted pipeline network contain at least one directed cycle (recirculation loop)?",
+      "reference_answer": false,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": true}",
+      "parsed_answer": true,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "directed_cycle_detection",
+      "scene_difficulty": 1,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "directed_cycle_detection_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_153392c4a91cfd",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000020.png",
+      "question": "Which currently OPEN isolation valves would individually make destination tank T02 unreachable from source tank T01 if closed?",
+      "reference_answer": [
+        "V02",
+        "V03"
+      ],
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": [\"T01\"]}",
+      "parsed_answer": [
+        "T01"
+      ],
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "critical_component",
+      "scene_difficulty": 2,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "critical_component_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_153392c4a91cfd",
+      "pair_id": null,
+      "evaluation_mode": "question_only",
+      "image_path": "images/scene_000020.png",
+      "question": "Which currently OPEN isolation valves would individually make destination tank T02 unreachable from source tank T01 if closed?",
+      "reference_answer": [
+        "V02",
+        "V03"
+      ],
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": [\"T01\"]}",
+      "parsed_answer": [
+        "T01"
+      ],
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "critical_component",
+      "scene_difficulty": 2,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "critical_component_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_173b903483edc5",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000004.png",
+      "question": "Which currently OPEN isolation valves would individually make destination tank T02 unreachable from source tank T01 if closed?",
+      "reference_answer": [
+        "V02"
+      ],
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": [\"T01\"]}",
+      "parsed_answer": [
+        "T01"
+      ],
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "critical_component",
+      "scene_difficulty": 1,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "critical_component_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_308acadca32f5d",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000027.png",
+      "question": "How many directional check valves are shown in the diagram?",
+      "reference_answer": 4,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": 2}",
+      "parsed_answer": 2,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "component_counting",
+      "scene_difficulty": 4,
+      "topology_family": "converging",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "component_counting_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_308acadca32f5d",
+      "pair_id": null,
+      "evaluation_mode": "question_only",
+      "image_path": "images/scene_000027.png",
+      "question": "How many directional check valves are shown in the diagram?",
+      "reference_answer": 4,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": 2}",
+      "parsed_answer": 2,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "component_counting",
+      "scene_difficulty": 4,
+      "topology_family": "converging",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "component_counting_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_3cf2ead48f5e0d",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000030.png",
+      "question": "Are there at least two distinct simple directed paths from T01 to T04 through operational components?",
+      "reference_answer": false,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": true}",
+      "parsed_answer": true,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "alternative_routing",
+      "scene_difficulty": 5,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "alternative_route_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_3cf2ead48f5e0d",
+      "pair_id": null,
+      "evaluation_mode": "question_only",
+      "image_path": "images/scene_000030.png",
+      "question": "Are there at least two distinct simple directed paths from T01 to T04 through operational components?",
+      "reference_answer": false,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": true}",
+      "parsed_answer": true,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "alternative_routing",
+      "scene_difficulty": 5,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "alternative_route_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_3db2c44187285e",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000001.png",
+      "question": "How many pumps in the ON state are depicted in the diagram?",
+      "reference_answer": 1,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": 2}",
+      "parsed_answer": 2,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "component_counting",
+      "scene_difficulty": 1,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "component_counting_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_42d14149f5b57b",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000013.png",
+      "question": "Ignoring operating states, which components are directly connected one hop downstream of pump P02?",
+      "reference_answer": [
+        "T02"
+      ],
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": [\"T01\"]}",
+      "parsed_answer": [
+        "T01"
+      ],
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "direct_connectivity",
+      "scene_difficulty": 3,
+      "topology_family": "parallel_branching",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "direct_connectivity_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_42d14149f5b57b",
+      "pair_id": null,
+      "evaluation_mode": "question_only",
+      "image_path": "images/scene_000013.png",
+      "question": "Ignoring operating states, which components are directly connected one hop downstream of pump P02?",
+      "reference_answer": [
+        "T02"
+      ],
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": [\"T01\"]}",
+      "parsed_answer": [
+        "T01"
+      ],
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "direct_connectivity",
+      "scene_difficulty": 3,
+      "topology_family": "parallel_branching",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "direct_connectivity_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_9eae365dd1c35f",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000020.png",
+      "question": "Ignoring operating states, which components are directly connected one hop downstream of isolation valve V01?",
+      "reference_answer": [
+        "J02"
+      ],
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": [\"T01\"]}",
+      "parsed_answer": [
+        "T01"
+      ],
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "direct_connectivity",
+      "scene_difficulty": 2,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "direct_connectivity_error",
+      "error_reason": null
+    },
+    {
+      "experiment_id": "mock_93b073dd4329",
+      "task_id": "ft_c31916d992364e",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000012.png",
+      "question": "Are there at least two distinct simple directed paths from T01 to T03 through operational components?",
+      "reference_answer": false,
+      "twin_reference_answer": null,
+      "raw_response": "{\"answer\": true}",
+      "parsed_answer": true,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "alternative_routing",
+      "scene_difficulty": 3,
+      "topology_family": "multi_stage",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "alternative_route_error",
+      "error_reason": null
+    }
+  ],
+  "notes": [
+    "Execution kind: MOCK (mock / mock-vision-v1).",
+    "Sampling strategy: balanced (seed=42, selected_tasks=20).",
+    "Valid completed-response accuracy and end-to-end attempted-task accuracy are reported separately so API or formatting failures are never concealed."
+  ]
+}

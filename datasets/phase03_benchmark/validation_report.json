@@ -1,0 +1,11 @@
+{
+  "dataset_id": "bmk_29aaaa2aa774",
+  "passed": true,
+  "total_tasks": 300,
+  "valid_tasks": 300,
+  "invalid_tasks": 0,
+  "solver_disagreement_count": 0,
+  "validation_duration_seconds": 0.524,
+  "failure_reasons": {},
+  "invalid_task_ids": []
+}

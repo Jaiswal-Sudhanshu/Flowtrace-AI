@@ -1,0 +1,6 @@
+experiment_id,execution_kind,provider,requested_model,returned_model,task_id,pair_id,evaluation_mode,question_family,scene_difficulty,topology_family,answer_type,status,is_correct,is_valid_format,reference_answer,parsed_answer,failure_category,error_reason,latency_ms,input_tokens,output_tokens,retry_count,estimated_cost_usd
+exp_708d813ce451,live,gemini,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ft_08c555910aa886,,image,operational_reachability,1,parallel_branching,component_set,correct,True,True,"[""T02"", ""T03""]","[""T02"", ""T03""]",,,1527.09,1340,18,0,unknown
+exp_708d813ce451,live,gemini,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ft_2028a84ddcad62,,image,multi_hop_path,1,bypass,hop_count,incorrect,False,True,5,7,multi_hop_path_error,,3360.12,1356,11,0,unknown
+exp_708d813ce451,live,gemini,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ft_2e7398e7dfe277,,image,alternative_routing,1,bypass,boolean,correct,True,True,true,true,,,2068.24,1314,10,0,unknown
+exp_708d813ce451,live,gemini,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ft_5621fad39a9b87,,image,state_recognition,1,linear,categorical,correct,True,True,"""on""","""on""",,,3842.96,1287,11,0,unknown
+exp_708d813ce451,live,gemini,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ft_bff76ee352371e,,image,component_counting,1,bypass,integer,correct,True,True,1,1,,,3743.11,1301,11,0,unknown

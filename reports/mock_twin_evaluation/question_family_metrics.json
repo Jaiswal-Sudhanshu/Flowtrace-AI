@@ -1,0 +1,58 @@
+{
+  "component_counting": {
+    "image": {
+      "numerator": 0,
+      "denominator": 2,
+      "value": 0.0
+    }
+  },
+  "critical_component": {
+    "image": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    }
+  },
+  "direct_connectivity": {
+    "image": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    }
+  },
+  "multi_hop_path": {
+    "image": {
+      "numerator": 0,
+      "denominator": 5,
+      "value": 0.0
+    }
+  },
+  "operational_reachability": {
+    "image": {
+      "numerator": 0,
+      "denominator": 5,
+      "value": 0.0
+    }
+  },
+  "physical_reachability": {
+    "image": {
+      "numerator": 0,
+      "denominator": 8,
+      "value": 0.0
+    }
+  },
+  "state_recognition": {
+    "image": {
+      "numerator": 0,
+      "denominator": 2,
+      "value": 0.0
+    }
+  },
+  "upstream_dependency": {
+    "image": {
+      "numerator": 2,
+      "denominator": 3,
+      "value": 0.6667
+    }
+  }
+}

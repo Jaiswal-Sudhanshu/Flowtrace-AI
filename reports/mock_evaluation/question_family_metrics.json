@@ -1,0 +1,62 @@
+{
+  "alternative_routing": {
+    "image": {
+      "numerator": 2,
+      "denominator": 5,
+      "value": 0.4
+    },
+    "question_only": {
+      "numerator": 2,
+      "denominator": 5,
+      "value": 0.4
+    }
+  },
+  "component_counting": {
+    "image": {
+      "numerator": 3,
+      "denominator": 5,
+      "value": 0.6
+    },
+    "question_only": {
+      "numerator": 3,
+      "denominator": 5,
+      "value": 0.6
+    }
+  },
+  "critical_component": {
+    "image": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    },
+    "question_only": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    }
+  },
+  "direct_connectivity": {
+    "image": {
+      "numerator": 0,
+      "denominator": 5,
+      "value": 0.0
+    },
+    "question_only": {
+      "numerator": 0,
+      "denominator": 5,
+      "value": 0.0
+    }
+  },
+  "directed_cycle_detection": {
+    "image": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "question_only": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    }
+  }
+}

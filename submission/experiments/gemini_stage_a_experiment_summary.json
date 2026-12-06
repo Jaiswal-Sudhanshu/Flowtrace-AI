@@ -1,0 +1,266 @@
+{
+  "experiment": {
+    "experiment_id": "exp_708d813ce451",
+    "execution_kind": "live",
+    "provider": "gemini",
+    "requested_model": "gemini-3.5-flash-lite",
+    "returned_model": "gemini-3.5-flash-lite",
+    "dataset_id": "bmk_29aaaa2aa774",
+    "dataset_kind": "benchmark",
+    "dataset_checksum": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+    "modes": [
+      "image"
+    ],
+    "prompt_version": "flowtrace_eval_v1.0",
+    "prompt_hash": "2b951a410e837c3a",
+    "sampling_seed": 42,
+    "status": "completed",
+    "created_at_utc": "2026-12-06T07:17:05.073135+00:00",
+    "updated_at_utc": "2026-12-06T07:17:24.947658+00:00",
+    "requests_attempted": 5,
+    "requests_succeeded": 5,
+    "requests_failed": 0,
+    "retries_used": 0,
+    "total_input_tokens": 6598,
+    "total_output_tokens": 61,
+    "estimated_cost_usd": null
+  },
+  "sampling_config": {
+    "dataset_path": "datasets/phase03_benchmark",
+    "dataset_kind": "benchmark",
+    "dataset_id": "bmk_29aaaa2aa774",
+    "dataset_checksum": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+    "seed": 42,
+    "count": 5,
+    "strategy": "balanced",
+    "question_families": [
+      "component_counting",
+      "state_recognition",
+      "operational_reachability",
+      "multi_hop_path",
+      "alternative_routing"
+    ],
+    "difficulties": [],
+    "topologies": [],
+    "answer_types": [],
+    "pair_categories": [],
+    "intervention_operators": [],
+    "selected_task_ids": [
+      "ft_2028a84ddcad62",
+      "ft_bff76ee352371e",
+      "ft_5621fad39a9b87",
+      "ft_08c555910aa886",
+      "ft_2e7398e7dfe277"
+    ],
+    "selected_pair_ids": []
+  },
+  "mode_summaries": {
+    "image": {
+      "mode": "image",
+      "total_attempted": 5,
+      "valid_completed": 5,
+      "correct_count": 4,
+      "incorrect_count": 1,
+      "invalid_format_count": 0,
+      "api_failure_count": 0,
+      "timeout_count": 0,
+      "rate_limit_count": 0,
+      "skipped_count": 0,
+      "valid_accuracy": {
+        "numerator": 4,
+        "denominator": 5,
+        "value": 0.8
+      },
+      "end_to_end_accuracy": {
+        "numerator": 4,
+        "denominator": 5,
+        "value": 0.8
+      },
+      "completion_rate": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "invalid_response_rate": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "api_failure_rate": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "macro_family_accuracy": 0.8,
+      "mean_latency_ms": 2908.3,
+      "median_latency_ms": 3360.12,
+      "total_input_tokens": 6598,
+      "total_output_tokens": 61,
+      "estimated_cost_usd": null,
+      "accuracy_ci": null
+    }
+  },
+  "ablation": null,
+  "counterfactual": null,
+  "by_question_family": {
+    "alternative_routing": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "component_counting": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "multi_hop_path": {
+      "image": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0
+      }
+    },
+    "operational_reachability": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "state_recognition": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    }
+  },
+  "by_difficulty": {
+    "L1": {
+      "image": {
+        "numerator": 4,
+        "denominator": 5,
+        "value": 0.8
+      }
+    }
+  },
+  "by_topology": {
+    "bypass": {
+      "image": {
+        "numerator": 2,
+        "denominator": 3,
+        "value": 0.6667
+      }
+    },
+    "linear": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "parallel_branching": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    }
+  },
+  "by_answer_type": {
+    "boolean": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "categorical": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "component_set": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "hop_count": {
+      "image": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0
+      }
+    },
+    "integer": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    }
+  },
+  "by_complexity_depth": {
+    "depth_1_2": {
+      "image": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1.0
+      }
+    },
+    "depth_3_4": {
+      "image": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      }
+    },
+    "depth_5_plus": {
+      "image": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+      }
+    }
+  },
+  "failure_counts": {
+    "multi_hop_path_error": 1
+  },
+  "representative_failures": [
+    {
+      "experiment_id": "exp_708d813ce451",
+      "task_id": "ft_2028a84ddcad62",
+      "pair_id": null,
+      "evaluation_mode": "image",
+      "image_path": "images/scene_000001.png",
+      "question": "What is the minimum number of pipeline connections required to reach destination tank T02 from source tank T01 through operational components? Answer with an integer or \"UNREACHABLE\".",
+      "reference_answer": 5,
+      "twin_reference_answer": null,
+      "raw_response": "```json\n{\"answer\": 7}\n```",
+      "parsed_answer": 7,
+      "twin_raw_response": null,
+      "twin_parsed_answer": null,
+      "question_family": "multi_hop_path",
+      "scene_difficulty": 1,
+      "topology_family": "bypass",
+      "pair_category": null,
+      "intervention_operator": null,
+      "status": "incorrect",
+      "failure_category": "multi_hop_path_error",
+      "error_reason": null
+    }
+  ],
+  "notes": [
+    "Execution kind: LIVE (gemini / gemini-3.5-flash-lite).",
+    "Sampling strategy: balanced (seed=42, selected_tasks=5).",
+    "Valid completed-response accuracy and end-to-end attempted-task accuracy are reported separately so API or formatting failures are never concealed."
+  ]
+}

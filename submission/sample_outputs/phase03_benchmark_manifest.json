@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "bmk_29aaaa2aa774",
+  "source_scenes_dataset_id": "ds_b0c206b6a40c",
+  "master_seed": 42,
+  "generation_config": {
+    "count": 300,
+    "difficulty_filter": null,
+    "families": "all",
+    "source_scenes_dir": "datasets/phase02_demo"
+  },
+  "relative_paths": {
+    "tasks_jsonl": "tasks.jsonl",
+    "model_tasks_jsonl": "model_tasks.jsonl",
+    "rejected_tasks_jsonl": "rejected_tasks.jsonl",
+    "generation_report_json": "generation_report.json",
+    "validation_report_json": "validation_report.json"
+  },
+  "checksums": {
+    "tasks_jsonl_sha256": "a907bb2f65ffe42b028edaa02d1aa459ab222ed8f0fbc2455ad11bbf0ab7b0c5",
+    "model_tasks_jsonl_sha256": "d097a6a4d0873f6e49f130dcd8d63ef2237afb86c2eceb61fc0465b4268f290c"
+  },
+  "scene_map": {
+    "scene_00d3d554041f": {
+      "scene_json": "scenes/scene_000003/scene.json",
+      "diagram_svg": "scenes/scene_000003/diagram.svg",
+      "image_png": "images/scene_000003.png"
+    },
+    "scene_013f57df33ea": {
+      "scene_json": "scenes/scene_000026/scene.json",
+      "diagram_svg": "scenes/scene_000026/diagram.svg",
+      "image_png": "images/scene_000026.png"
+    },
+    "scene_1064dcc393a5": {
+      "scene_json": "scenes/scene_000022/scene.json",
+      "diagram_svg": "scenes/scene_000022/diagram.svg",
+      "image_png": "images/scene_000022.png"
+    },
+    "scene_147769db7449": {
+      "scene_json": "scenes/scene_000027/scene.json",
+      "diagram_svg": "scenes/scene_000027/diagram.svg",
+      "image_png": "images/scene_000027.png"
+    },
+    "scene_22b43cf8bc59": {
+      "scene_json": "scenes/scene_000011/scene.json",
+      "diagram_svg": "scenes/scene_000011/diagram.svg",
+      "image_png": "images/scene_000011.png"
+    },
+    "scene_2e23b027dfd0": {
+      "scene_json": "scenes/scene_000030/scene.json",
+      "diagram_svg": "scenes/scene_000030/diagram.svg",
+      "image_png": "images/scene_000030.png"
+    },
+    "scene_3364db23ebcd": {
+      "scene_json": "scenes/scene_000015/scene.json",
+      "diagram_svg": "scenes/scene_000015/diagram.svg",
+      "image_png": "images/scene_000015.png"
+    },
+    "scene_36c3ed7239e1": {
+      "scene_json": "scenes/scene_000014/scene.json",
+      "diagram_svg": "scenes/scene_000014/diagram.svg",
+      "image_png": "images/scene_000014.png"
+    },
+    "scene_37bce8451783": {
+      "scene_json": "scenes/scene_000010/scene.json",
+      "diagram_svg": "scenes/scene_000010/diagram.svg",
+      "image_png": "images/scene_000010.png"
+    },
+    "scene_3ffd7be4ae4a": {
+      "scene_json": "scenes/scene_000025/scene.json",
+      "diagram_svg": "scenes/scene_000025/diagram.svg",
+      "image_png": "images/scene_000025.png"
+    },
+    "scene_557231fa06c8": {
+      "scene_json": "scenes/scene_000019/scene.json",
+      "diagram_svg": "scenes/scene_000019/diagram.svg",
+      "image_png": "images/scene_000019.png"
+    },
+    "scene_5d3835f3ec20": {
+      "scene_json": "scenes/scene_000028/scene.json",
+      "diagram_svg": "scenes/scene_000028/diagram.svg",
+      "image_png": "images/scene_000028.png"
+    },
+    "scene_644ad3d3703c": {
+      "scene_json": "scenes/scene_000029/scene.json",
+      "diagram_svg": "scenes/scene_000029/diagram.svg",
+      "image_png": "images/scene_000029.png"
+    },
+    "scene_65b2cf5a6200": {
+      "scene_json": "scenes/scene_000007/scene.json",
+      "diagram_svg": "scenes/scene_000007/diagram.svg",
+      "image_png": "images/scene_000007.png"
+    },
+    "scene_72d1fe0a774d": {
+      "scene_json": "scenes/scene_000006/scene.json",
+      "diagram_svg": "scenes/scene_000006/diagram.svg",
+      "image_png": "images/scene_000006.png"
+    },
+    "scene_74d5126ccdaf": {
+      "scene_json": "scenes/scene_000009/scene.json",
+      "diagram_svg": "scenes/scene_000009/diagram.svg",
+      "image_png": "images/scene_000009.png"
+    },
+    "scene_84ebb21bccc3": {
+      "scene_json": "scenes/scene_000002/scene.json",
+      "diagram_svg": "scenes/scene_000002/diagram.svg",
+      "image_png": "images/scene_000002.png"
+    },
+    "scene_95e55c3eda8b": {
+      "scene_json": "scenes/scene_000004/scene.json",
+      "diagram_svg": "scenes/scene_000004/diagram.svg",
+      "image_png": "images/scene_000004.png"
+    },
+    "scene_aab9227c01bc": {
+      "scene_json": "scenes/scene_000021/scene.json",
+      "diagram_svg": "scenes/scene_000021/diagram.svg",
+      "image_png": "images/scene_000021.png"
+    },
+    "scene_b4e9b222b272": {
+      "scene_json": "scenes/scene_000001/scene.json",
+      "diagram_svg": "scenes/scene_000001/diagram.svg",
+      "image_png": "images/scene_000001.png"
+    },
+    "scene_c850c6a602d7": {
+      "scene_json": "scenes/scene_000017/scene.json",
+      "diagram_svg": "scenes/scene_000017/diagram.svg",
+      "image_png": "images/scene_000017.png"
+    },
+    "scene_cf22d509b8e6": {
+      "scene_json": "scenes/scene_000013/scene.json",
+      "diagram_svg": "scenes/scene_000013/diagram.svg",
+      "image_png": "images/scene_000013.png"
+    },
+    "scene_d024a5298568": {
+      "scene_json": "scenes/scene_000020/scene.json",
+      "diagram_svg": "scenes/scene_000020/diagram.svg",
+      "image_png": "images/scene_000020.png"
+    },
+    "scene_d259756da7ca": {
+      "scene_json": "scenes/scene_000023/scene.json",
+      "diagram_svg": "scenes/scene_000023/diagram.svg",
+      "image_png": "images/scene_000023.png"
+    },
+    "scene_d3dcf991e7be": {
+      "scene_json": "scenes/scene_000024/scene.json",
+      "diagram_svg": "scenes/scene_000024/diagram.svg",
+      "image_png": "images/scene_000024.png"
+    },
+    "scene_d530f8f9140c": {
+      "scene_json": "scenes/scene_000012/scene.json",
+      "diagram_svg": "scenes/scene_000012/diagram.svg",
+      "image_png": "images/scene_000012.png"
+    },
+    "scene_e0593f2f085a": {
+      "scene_json": "scenes/scene_000005/scene.json",
+      "diagram_svg": "scenes/scene_000005/diagram.svg",
+      "image_png": "images/scene_000005.png"
+    },
+    "scene_e3bfe219785a": {
+      "scene_json": "scenes/scene_000016/scene.json",
+      "diagram_svg": "scenes/scene_000016/diagram.svg",
+      "image_png": "images/scene_000016.png"
+    },
+    "scene_e99e9b0ed271": {
+      "scene_json": "scenes/scene_000018/scene.json",
+      "diagram_svg": "scenes/scene_000018/diagram.svg",
+      "image_png": "images/scene_000018.png"
+    },
+    "scene_fe1b0de758a4": {
+      "scene_json": "scenes/scene_000008/scene.json",
+      "diagram_svg": "scenes/scene_000008/diagram.svg",
+      "image_png": "images/scene_000008.png"
+    }
+  }
+}

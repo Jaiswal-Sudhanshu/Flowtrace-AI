@@ -1,0 +1,8 @@
+experiment_id,execution_kind,provider,requested_model,dataset_id,mode,valid_accuracy,valid_num,valid_den,end_to_end_accuracy,macro_family_accuracy,mean_latency_ms,estimated_cost_usd
+exp_708d813ce451,live,gemini,gemini-3.5-flash-lite,bmk_29aaaa2aa774,image,0.8,4,5,0.8,0.8,2908.3,unknown
+exp_65c4ee542078,live,gemini,gemini-2.5-flash,bmk_29aaaa2aa774,image,,0,0,0.0,0.0,860.02,unknown
+exp_58b2a390dff0,live,anthropic,claude-sonnet-4-20250514,bmk_29aaaa2aa774,image,,0,0,0.0,0.0,44530.29,unknown
+exp_3742e6507538,live,anthropic,claude-sonnet-4-20250514,bmk_29aaaa2aa774,image,,0,0,0.0,0.0,0.09,unknown
+mock_775dbe689701,mock,mock,mock-twin-v1,twins_ffaf547f9d0c,image,0.0606,2,33,0.0606,0.0833,1.5,unknown
+mock_93b073dd4329,mock,mock,mock-vision-v1,bmk_29aaaa2aa774,image,0.25,5,20,0.25,0.2,1.5,unknown
+mock_93b073dd4329,mock,mock,mock-vision-v1,bmk_29aaaa2aa774,question_only,0.25,5,20,0.25,0.2,1.5,unknown

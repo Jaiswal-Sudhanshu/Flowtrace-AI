@@ -1,0 +1,28 @@
+{
+  "matched_task_count": 20,
+  "matched_valid_both": 20,
+  "image_only_correct": 0,
+  "question_only_correct": 0,
+  "both_correct": 5,
+  "neither_correct": 15,
+  "image_accuracy": {
+    "numerator": 5,
+    "denominator": 20,
+    "value": 0.25
+  },
+  "question_only_accuracy": {
+    "numerator": 5,
+    "denominator": 20,
+    "value": 0.25
+  },
+  "visual_grounding_gain_pp": 0.0,
+  "gain_ci_pp": {
+    "estimate": 0.0,
+    "ci_lower": 0.0,
+    "ci_upper": 0.0,
+    "cluster_count": 15,
+    "bootstrap_resamples": 500,
+    "cluster_unit": "scene"
+  },
+  "incomplete_or_failed_count": 0
+}

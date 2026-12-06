@@ -1,0 +1,9 @@
+question_family,mode,numerator,denominator,accuracy
+component_counting,image,0,2,0.0
+critical_component,image,0,4,0.0
+direct_connectivity,image,0,4,0.0
+multi_hop_path,image,0,5,0.0
+operational_reachability,image,0,5,0.0
+physical_reachability,image,0,8,0.0
+state_recognition,image,0,2,0.0
+upstream_dependency,image,2,3,0.6667

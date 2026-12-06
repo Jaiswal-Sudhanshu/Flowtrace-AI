@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "ftp_84615b8b77f804",
+  "original_task_id": "ft_206d3d9eae7040",
+  "twin_task_id": "ft_0968721aeae0ff",
+  "original_scene_id": "scene_d024a5298568",
+  "twin_scene_id": "scene_d024a5298568",
+  "question_family": "multi_hop_path",
+  "question_spec": {
+    "question_family": "multi_hop_path",
+    "graph_mode": "operational",
+    "answer_type": "hop_count",
+    "source_id": "T01",
+    "target_id": "T02",
+    "relevant_component_ids": [
+      "T01",
+      "T02"
+    ],
+    "parameters": {},
+    "template_id": "min_hops_v1"
+  },
+  "question": "What is the minimum number of pipeline connections required to reach destination tank T02 from source tank T01 through operational components? Answer with an integer or \"UNREACHABLE\".",
+  "answer_type": "hop_count",
+  "scene_difficulty": 2,
+  "topology_family": "bypass",
+  "pair_category": "appearance_only",
+  "intervention_operator": "font_scale",
+  "target_id": null,
+  "original_value": "font_size=10.5",
+  "modified_value": "font_size=11.6",
+  "appearance_params": {
+    "font_size": 11.6
+  },
+  "expected_answer_relationship": "preserved",
+  "verified_answer_relationship": "preserved",
+  "original_reference_answer": 5,
+  "twin_reference_answer": 5,
+  "original_image_path": "images/img_a715e5e523d6.png",
+  "twin_image_path": "images/img_01f04af1f8c3.png",
+  "layout_invariance_verified": true,
+  "semantic_difference_count": 0,
+  "visual_diff": {
+    "original_dimensions": [
+      1296,
+      528
+    ],
+    "twin_dimensions": [
+      1296,
+      528
+    ],
+    "dimensions_match": true,
+    "changed_pixel_count": 3801,
+    "total_pixel_count": 684288,
+    "changed_pixel_fraction": 0.005555,
+    "mean_abs_diff": 0.481,
+    "diff_bbox": [
+      47,
+      99,
+      1185,
+      329
+    ],
+    "target_region_bbox": null,
+    "target_region_changed": true,
+    "unrelated_region_max_fraction": 0.0,
+    "mask_path": null
+  },
+  "primary_solver_original": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": 5,
+    "error": null,
+    "explanation": "Minimum hop count T01->T02: 5.",
+    "details": {}
+  },
+  "secondary_solver_original": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": 5,
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "primary_solver_twin": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": 5,
+    "error": null,
+    "explanation": "Minimum hop count T01->T02: 5.",
+    "details": {}
+  },
+  "secondary_solver_twin": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": 5,
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "generation_seed": 6638521261096042659,
+  "validation_status": "valid"
+}

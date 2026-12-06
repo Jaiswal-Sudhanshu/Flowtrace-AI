@@ -1,0 +1,6 @@
+question_family,mode,numerator,denominator,accuracy
+alternative_routing,image,1,1,1.0
+component_counting,image,1,1,1.0
+multi_hop_path,image,0,1,0.0
+operational_reachability,image,1,1,1.0
+state_recognition,image,1,1,1.0

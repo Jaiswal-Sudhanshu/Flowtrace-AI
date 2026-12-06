@@ -1,0 +1,4 @@
+experiment_id,execution_kind,provider,requested_model,dataset_id,mode,valid_accuracy,valid_num,valid_den,end_to_end_accuracy,macro_family_accuracy,mean_latency_ms,estimated_cost_usd
+mock_775dbe689701,mock,mock,mock-twin-v1,twins_ffaf547f9d0c,image,0.0606,2,33,0.0606,0.0833,1.5,unknown
+mock_93b073dd4329,mock,mock,mock-vision-v1,bmk_29aaaa2aa774,image,0.25,5,20,0.25,0.2,1.5,unknown
+mock_93b073dd4329,mock,mock,mock-vision-v1,bmk_29aaaa2aa774,question_only,0.25,5,20,0.25,0.2,1.5,unknown

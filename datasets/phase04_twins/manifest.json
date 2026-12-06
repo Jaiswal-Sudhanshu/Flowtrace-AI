@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "twins_ffaf547f9d0c",
+  "source_tasks_dataset_id": "bmk_29aaaa2aa774",
+  "master_seed": 42,
+  "generation_config": {
+    "count": 100,
+    "quotas": {
+      "answer_changing_semantic": 50,
+      "answer_preserving_semantic": 20,
+      "appearance_only": 30
+    },
+    "source_tasks_dir": "datasets/phase03_benchmark"
+  },
+  "relative_paths": {
+    "pairs_jsonl": "pairs.jsonl",
+    "tasks_jsonl": "tasks.jsonl",
+    "model_tasks_jsonl": "model_tasks.jsonl",
+    "rejected_pairs_jsonl": "rejected_pairs.jsonl",
+    "generation_report_json": "generation_report.json",
+    "validation_report_json": "validation_report.json",
+    "audit_gallery_html": "audit/gallery.html",
+    "audit_report_md": "audit/audit_report.md"
+  },
+  "checksums": {
+    "pairs_jsonl_sha256": "ffaf547f9d0c806e24dd56f19c98b3362d266ba6bc67f93aa929846cb4921162",
+    "tasks_jsonl_sha256": "e5e241c135457a46744e7b05e84bf17e716a4f5860cccf265bf0a219109b51b1",
+    "model_tasks_jsonl_sha256": "31147f5a67cb3fce4e6ea3d20ba8c0c21f75827006578526daf8f1bda81e13a5"
+  },
+  "scene_map": {
+    "scene_d024a5298568": {
+      "scene_json": "scenes/scene_d024a5298568/scene.json",
+      "diagram_svg": "scenes/scene_d024a5298568/diagram.svg"
+    },
+    "scene_ae69c95a5250": {
+      "scene_json": "scenes/scene_ae69c95a5250/scene.json",
+      "diagram_svg": "scenes/scene_ae69c95a5250/diagram.svg"
+    },
+    "scene_65b2cf5a6200": {
+      "scene_json": "scenes/scene_65b2cf5a6200/scene.json",
+      "diagram_svg": "scenes/scene_65b2cf5a6200/diagram.svg"
+    },
+    "scene_6a43c4d42064": {
+      "scene_json": "scenes/scene_6a43c4d42064/scene.json",
+      "diagram_svg": "scenes/scene_6a43c4d42064/diagram.svg"
+    },
+    "scene_28f15ebbb3d4": {
+      "scene_json": "scenes/scene_28f15ebbb3d4/scene.json",
+      "diagram_svg": "scenes/scene_28f15ebbb3d4/diagram.svg"
+    },
+    "scene_738cd257cecc": {
+      "scene_json": "scenes/scene_738cd257cecc/scene.json",
+      "diagram_svg": "scenes/scene_738cd257cecc/diagram.svg"
+    },
+    "scene_b82645854262": {
+      "scene_json": "scenes/scene_b82645854262/scene.json",
+      "diagram_svg": "scenes/scene_b82645854262/diagram.svg"
+    },
+    "scene_aab9227c01bc": {
+      "scene_json": "scenes/scene_aab9227c01bc/scene.json",
+      "diagram_svg": "scenes/scene_aab9227c01bc/diagram.svg"
+    },
+    "scene_74c6803d3825": {
+      "scene_json": "scenes/scene_74c6803d3825/scene.json",
+      "diagram_svg": "scenes/scene_74c6803d3825/diagram.svg"
+    },
+    "scene_5d3835f3ec20": {
+      "scene_json": "scenes/scene_5d3835f3ec20/scene.json",
+      "diagram_svg": "scenes/scene_5d3835f3ec20/diagram.svg"
+    },
+    "scene_044a54bb0ef8": {
+      "scene_json": "scenes/scene_044a54bb0ef8/scene.json",
+      "diagram_svg": "scenes/scene_044a54bb0ef8/diagram.svg"
+    },
+    "scene_d9e8b34a691e": {
+      "scene_json": "scenes/scene_d9e8b34a691e/scene.json",
+      "diagram_svg": "scenes/scene_d9e8b34a691e/diagram.svg"
+    },
+    "scene_bf85d704f52e": {
+      "scene_json": "scenes/scene_bf85d704f52e/scene.json",
+      "diagram_svg": "scenes/scene_bf85d704f52e/diagram.svg"
+    },
+    "scene_557231fa06c8": {
+      "scene_json": "scenes/scene_557231fa06c8/scene.json",
+      "diagram_svg": "scenes/scene_557231fa06c8/diagram.svg"
+    },
+    "scene_7777e4d2030b": {
+      "scene_json": "scenes/scene_7777e4d2030b/scene.json",
+      "diagram_svg": "scenes/scene_7777e4d2030b/diagram.svg"
+    },
+    "scene_3ffd7be4ae4a": {
+      "scene_json": "scenes/scene_3ffd7be4ae4a/scene.json",
+      "diagram_svg": "scenes/scene_3ffd7be4ae4a/diagram.svg"
+    },
+    "scene_965bd275f625": {
+      "scene_json": "scenes/scene_965bd275f625/scene.json",
+      "diagram_svg": "scenes/scene_965bd275f625/diagram.svg"
+    },
+    "scene_28973c79cb2b": {
+      "scene_json": "scenes/scene_28973c79cb2b/scene.json",
+      "diagram_svg": "scenes/scene_28973c79cb2b/diagram.svg"
+    },
+    "scene_cf22d509b8e6": {
+      "scene_json": "scenes/scene_cf22d509b8e6/scene.json",
+      "diagram_svg": "scenes/scene_cf22d509b8e6/diagram.svg"
+    },
+    "scene_70c671b52bf3": {
+      "scene_json": "scenes/scene_70c671b52bf3/scene.json",
+      "diagram_svg": "scenes/scene_70c671b52bf3/diagram.svg"
+    },
+    "scene_644ad3d3703c": {
+      "scene_json": "scenes/scene_644ad3d3703c/scene.json",
+      "diagram_svg": "scenes/scene_644ad3d3703c/diagram.svg"
+    },
+    "scene_46c4eb8f7a94": {
+      "scene_json": "scenes/scene_46c4eb8f7a94/scene.json",
+      "diagram_svg": "scenes/scene_46c4eb8f7a94/diagram.svg"
+    },
+    "scene_e99e9b0ed271": {
+      "scene_json": "scenes/scene_e99e9b0ed271/scene.json",
+      "diagram_svg": "scenes/scene_e99e9b0ed271/diagram.svg"
+    },
+    "scene_497b30dcc0a3": {
+      "scene_json": "scenes/scene_497b30dcc0a3/scene.json",
+      "diagram_svg": "scenes/scene_497b30dcc0a3/diagram.svg"
+    },
+    "scene_15a883fd0d41": {
+      "scene_json": "scenes/scene_15a883fd0d41/scene.json",
+      "diagram_svg": "scenes/scene_15a883fd0d41/diagram.svg"
+    },
+    "scene_84ebb21bccc3": {
+      "scene_json": "scenes/scene_84ebb21bccc3/scene.json",
+      "diagram_svg": "scenes/scene_84ebb21bccc3/diagram.svg"
+    },
+    "scene_fc0c33e098d7": {
+      "scene_json": "scenes/scene_fc0c33e098d7/scene.json",
+      "diagram_svg": "scenes/scene_fc0c33e098d7/diagram.svg"
+    },
+    "scene_2311bf7e979f": {
+      "scene_json": "scenes/scene_2311bf7e979f/scene.json",
+      "diagram_svg": "scenes/scene_2311bf7e979f/diagram.svg"
+    },
+    "scene_72d1fe0a774d": {
+      "scene_json": "scenes/scene_72d1fe0a774d/scene.json",
+      "diagram_svg": "scenes/scene_72d1fe0a774d/diagram.svg"
+    },
+    "scene_bcb6e6669c2f": {
+      "scene_json": "scenes/scene_bcb6e6669c2f/scene.json",
+      "diagram_svg": "scenes/scene_bcb6e6669c2f/diagram.svg"
+    },
+    "scene_36c3ed7239e1": {
+      "scene_json": "scenes/scene_36c3ed7239e1/scene.json",
+      "diagram_svg": "scenes/scene_36c3ed7239e1/diagram.svg"
+    },
+    "scene_537f07805555": {
+      "scene_json": "scenes/scene_537f07805555/scene.json",
+      "diagram_svg": "scenes/scene_537f07805555/diagram.svg"
+    },
+    "scene_ebebba89f4e7": {
+      "scene_json": "scenes/scene_ebebba89f4e7/scene.json",
+      "diagram_svg": "scenes/scene_ebebba89f4e7/diagram.svg"
+    },
+    "scene_110a51b99b5e": {
+      "scene_json": "scenes/scene_110a51b99b5e/scene.json",
+      "diagram_svg": "scenes/scene_110a51b99b5e/diagram.svg"
+    },
+    "scene_b4e9b222b272": {
+      "scene_json": "scenes/scene_b4e9b222b272/scene.json",
+      "diagram_svg": "scenes/scene_b4e9b222b272/diagram.svg"
+    },
+    "scene_8ffd7917e1c5": {
+      "scene_json": "scenes/scene_8ffd7917e1c5/scene.json",
+      "diagram_svg": "scenes/scene_8ffd7917e1c5/diagram.svg"
+    },
+    "scene_c850c6a602d7": {
+      "scene_json": "scenes/scene_c850c6a602d7/scene.json",
+      "diagram_svg": "scenes/scene_c850c6a602d7/diagram.svg"
+    },
+    "scene_e4e0d16e1719": {
+      "scene_json": "scenes/scene_e4e0d16e1719/scene.json",
+      "diagram_svg": "scenes/scene_e4e0d16e1719/diagram.svg"
+    },
+    "scene_6904394f5af9": {
+      "scene_json": "scenes/scene_6904394f5af9/scene.json",
+      "diagram_svg": "scenes/scene_6904394f5af9/diagram.svg"
+    },
+    "scene_fbbdf4bb6242": {
+      "scene_json": "scenes/scene_fbbdf4bb6242/scene.json",
+      "diagram_svg": "scenes/scene_fbbdf4bb6242/diagram.svg"
+    },
+    "scene_95e55c3eda8b": {
+      "scene_json": "scenes/scene_95e55c3eda8b/scene.json",
+      "diagram_svg": "scenes/scene_95e55c3eda8b/diagram.svg"
+    },
+    "scene_455929c90509": {
+      "scene_json": "scenes/scene_455929c90509/scene.json",
+      "diagram_svg": "scenes/scene_455929c90509/diagram.svg"
+    },
+    "scene_74d5126ccdaf": {
+      "scene_json": "scenes/scene_74d5126ccdaf/scene.json",
+      "diagram_svg": "scenes/scene_74d5126ccdaf/diagram.svg"
+    },
+    "scene_047f510f247d": {
+      "scene_json": "scenes/scene_047f510f247d/scene.json",
+      "diagram_svg": "scenes/scene_047f510f247d/diagram.svg"
+    },
+    "scene_bf6bcb4bf138": {
+      "scene_json": "scenes/scene_bf6bcb4bf138/scene.json",
+      "diagram_svg": "scenes/scene_bf6bcb4bf138/diagram.svg"
+    },
+    "scene_1b4d1a9c18b1": {
+      "scene_json": "scenes/scene_1b4d1a9c18b1/scene.json",
+      "diagram_svg": "scenes/scene_1b4d1a9c18b1/diagram.svg"
+    },
+    "scene_1064dcc393a5": {
+      "scene_json": "scenes/scene_1064dcc393a5/scene.json",
+      "diagram_svg": "scenes/scene_1064dcc393a5/diagram.svg"
+    },
+    "scene_12253528cddb": {
+      "scene_json": "scenes/scene_12253528cddb/scene.json",
+      "diagram_svg": "scenes/scene_12253528cddb/diagram.svg"
+    },
+    "scene_37bce8451783": {
+      "scene_json": "scenes/scene_37bce8451783/scene.json",
+      "diagram_svg": "scenes/scene_37bce8451783/diagram.svg"
+    },
+    "scene_a71142fc468c": {
+      "scene_json": "scenes/scene_a71142fc468c/scene.json",
+      "diagram_svg": "scenes/scene_a71142fc468c/diagram.svg"
+    },
+    "scene_08fcd9d6ffa8": {
+      "scene_json": "scenes/scene_08fcd9d6ffa8/scene.json",
+      "diagram_svg": "scenes/scene_08fcd9d6ffa8/diagram.svg"
+    },
+    "scene_e3bfe219785a": {
+      "scene_json": "scenes/scene_e3bfe219785a/scene.json",
+      "diagram_svg": "scenes/scene_e3bfe219785a/diagram.svg"
+    },
+    "scene_1ab5c4363928": {
+      "scene_json": "scenes/scene_1ab5c4363928/scene.json",
+      "diagram_svg": "scenes/scene_1ab5c4363928/diagram.svg"
+    },
+    "scene_4749fdc2e494": {
+      "scene_json": "scenes/scene_4749fdc2e494/scene.json",
+      "diagram_svg": "scenes/scene_4749fdc2e494/diagram.svg"
+    },
+    "scene_d259756da7ca": {
+      "scene_json": "scenes/scene_d259756da7ca/scene.json",
+      "diagram_svg": "scenes/scene_d259756da7ca/diagram.svg"
+    },
+    "scene_6db6b6d1abf1": {
+      "scene_json": "scenes/scene_6db6b6d1abf1/scene.json",
+      "diagram_svg": "scenes/scene_6db6b6d1abf1/diagram.svg"
+    },
+    "scene_3364db23ebcd": {
+      "scene_json": "scenes/scene_3364db23ebcd/scene.json",
+      "diagram_svg": "scenes/scene_3364db23ebcd/diagram.svg"
+    },
+    "scene_5d5297e8aa71": {
+      "scene_json": "scenes/scene_5d5297e8aa71/scene.json",
+      "diagram_svg": "scenes/scene_5d5297e8aa71/diagram.svg"
+    },
+    "scene_3f8773bfd10a": {
+      "scene_json": "scenes/scene_3f8773bfd10a/scene.json",
+      "diagram_svg": "scenes/scene_3f8773bfd10a/diagram.svg"
+    },
+    "scene_704997c1f2b4": {
+      "scene_json": "scenes/scene_704997c1f2b4/scene.json",
+      "diagram_svg": "scenes/scene_704997c1f2b4/diagram.svg"
+    },
+    "scene_2845463fcc2a": {
+      "scene_json": "scenes/scene_2845463fcc2a/scene.json",
+      "diagram_svg": "scenes/scene_2845463fcc2a/diagram.svg"
+    },
+    "scene_9b50caae93da": {
+      "scene_json": "scenes/scene_9b50caae93da/scene.json",
+      "diagram_svg": "scenes/scene_9b50caae93da/diagram.svg"
+    },
+    "scene_3972f8162a9d": {
+      "scene_json": "scenes/scene_3972f8162a9d/scene.json",
+      "diagram_svg": "scenes/scene_3972f8162a9d/diagram.svg"
+    },
+    "scene_d3dcf991e7be": {
+      "scene_json": "scenes/scene_d3dcf991e7be/scene.json",
+      "diagram_svg": "scenes/scene_d3dcf991e7be/diagram.svg"
+    },
+    "scene_1300273b2b80": {
+      "scene_json": "scenes/scene_1300273b2b80/scene.json",
+      "diagram_svg": "scenes/scene_1300273b2b80/diagram.svg"
+    },
+    "scene_6f3bd6bb06ba": {
+      "scene_json": "scenes/scene_6f3bd6bb06ba/scene.json",
+      "diagram_svg": "scenes/scene_6f3bd6bb06ba/diagram.svg"
+    },
+    "scene_588a1654f398": {
+      "scene_json": "scenes/scene_588a1654f398/scene.json",
+      "diagram_svg": "scenes/scene_588a1654f398/diagram.svg"
+    },
+    "scene_4eed3ada1e21": {
+      "scene_json": "scenes/scene_4eed3ada1e21/scene.json",
+      "diagram_svg": "scenes/scene_4eed3ada1e21/diagram.svg"
+    },
+    "scene_de77d4b67a9b": {
+      "scene_json": "scenes/scene_de77d4b67a9b/scene.json",
+      "diagram_svg": "scenes/scene_de77d4b67a9b/diagram.svg"
+    },
+    "scene_6733dedafa89": {
+      "scene_json": "scenes/scene_6733dedafa89/scene.json",
+      "diagram_svg": "scenes/scene_6733dedafa89/diagram.svg"
+    },
+    "scene_1f1709365d74": {
+      "scene_json": "scenes/scene_1f1709365d74/scene.json",
+      "diagram_svg": "scenes/scene_1f1709365d74/diagram.svg"
+    },
+    "scene_622341c44407": {
+      "scene_json": "scenes/scene_622341c44407/scene.json",
+      "diagram_svg": "scenes/scene_622341c44407/diagram.svg"
+    },
+    "scene_37faca9742c6": {
+      "scene_json": "scenes/scene_37faca9742c6/scene.json",
+      "diagram_svg": "scenes/scene_37faca9742c6/diagram.svg"
+    },
+    "scene_e0593f2f085a": {
+      "scene_json": "scenes/scene_e0593f2f085a/scene.json",
+      "diagram_svg": "scenes/scene_e0593f2f085a/diagram.svg"
+    },
+    "scene_266f9cd667c0": {
+      "scene_json": "scenes/scene_266f9cd667c0/scene.json",
+      "diagram_svg": "scenes/scene_266f9cd667c0/diagram.svg"
+    },
+    "scene_d25994a81db2": {
+      "scene_json": "scenes/scene_d25994a81db2/scene.json",
+      "diagram_svg": "scenes/scene_d25994a81db2/diagram.svg"
+    },
+    "scene_e7e55a5bc24a": {
+      "scene_json": "scenes/scene_e7e55a5bc24a/scene.json",
+      "diagram_svg": "scenes/scene_e7e55a5bc24a/diagram.svg"
+    },
+    "scene_f252fcdcfacd": {
+      "scene_json": "scenes/scene_f252fcdcfacd/scene.json",
+      "diagram_svg": "scenes/scene_f252fcdcfacd/diagram.svg"
+    },
+    "scene_89a7215e598a": {
+      "scene_json": "scenes/scene_89a7215e598a/scene.json",
+      "diagram_svg": "scenes/scene_89a7215e598a/diagram.svg"
+    },
+    "scene_1b6071ccaa51": {
+      "scene_json": "scenes/scene_1b6071ccaa51/scene.json",
+      "diagram_svg": "scenes/scene_1b6071ccaa51/diagram.svg"
+    },
+    "scene_3f948edbcccd": {
+      "scene_json": "scenes/scene_3f948edbcccd/scene.json",
+      "diagram_svg": "scenes/scene_3f948edbcccd/diagram.svg"
+    },
+    "scene_fe1ec40e623b": {
+      "scene_json": "scenes/scene_fe1ec40e623b/scene.json",
+      "diagram_svg": "scenes/scene_fe1ec40e623b/diagram.svg"
+    },
+    "scene_e45fa67e8fe3": {
+      "scene_json": "scenes/scene_e45fa67e8fe3/scene.json",
+      "diagram_svg": "scenes/scene_e45fa67e8fe3/diagram.svg"
+    },
+    "scene_a8a221f8c46a": {
+      "scene_json": "scenes/scene_a8a221f8c46a/scene.json",
+      "diagram_svg": "scenes/scene_a8a221f8c46a/diagram.svg"
+    },
+    "scene_4c87e4097b53": {
+      "scene_json": "scenes/scene_4c87e4097b53/scene.json",
+      "diagram_svg": "scenes/scene_4c87e4097b53/diagram.svg"
+    },
+    "scene_2e23b027dfd0": {
+      "scene_json": "scenes/scene_2e23b027dfd0/scene.json",
+      "diagram_svg": "scenes/scene_2e23b027dfd0/diagram.svg"
+    }
+  }
+}

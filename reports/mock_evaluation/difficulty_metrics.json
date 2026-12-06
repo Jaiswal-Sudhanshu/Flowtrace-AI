@@ -1,0 +1,62 @@
+{
+  "L1": {
+    "image": {
+      "numerator": 1,
+      "denominator": 5,
+      "value": 0.2
+    },
+    "question_only": {
+      "numerator": 1,
+      "denominator": 5,
+      "value": 0.2
+    }
+  },
+  "L2": {
+    "image": {
+      "numerator": 2,
+      "denominator": 4,
+      "value": 0.5
+    },
+    "question_only": {
+      "numerator": 2,
+      "denominator": 4,
+      "value": 0.5
+    }
+  },
+  "L3": {
+    "image": {
+      "numerator": 1,
+      "denominator": 4,
+      "value": 0.25
+    },
+    "question_only": {
+      "numerator": 1,
+      "denominator": 4,
+      "value": 0.25
+    }
+  },
+  "L4": {
+    "image": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    },
+    "question_only": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    }
+  },
+  "L5": {
+    "image": {
+      "numerator": 1,
+      "denominator": 3,
+      "value": 0.3333
+    },
+    "question_only": {
+      "numerator": 1,
+      "denominator": 3,
+      "value": 0.3333
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "ft_2e7398e7dfe277",
+  "image_path": "images/scene_000004.png",
+  "question": "Are there at least two distinct simple directed paths from T01 to T02 through operational components?",
+  "answer_type": "boolean",
+  "response_format_instructions": "FlowTrace Simplified Connectivity Rules: (1) Flow follows directed pipeline arrows only and cannot travel backward. (2) Pipeline crossings marked with a bridge arc (no junction dot) do not connect. (3) Operational flow requires ACTIVE tanks/check-valves/junctions/filters, ON pumps, and OPEN isolation valves; CLOSED/OFF/FAULT/BLK/EMPTY/ISOL states block flow. Return ONLY valid JSON: {\"answer\": true} or {\"answer\": false}."
+}

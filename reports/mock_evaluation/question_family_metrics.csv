@@ -1,0 +1,11 @@
+question_family,mode,numerator,denominator,accuracy
+alternative_routing,image,2,5,0.4
+alternative_routing,question_only,2,5,0.4
+component_counting,image,3,5,0.6
+component_counting,question_only,3,5,0.6
+critical_component,image,0,4,0.0
+critical_component,question_only,0,4,0.0
+direct_connectivity,image,0,5,0.0
+direct_connectivity,question_only,0,5,0.0
+directed_cycle_detection,image,0,1,0.0
+directed_cycle_detection,question_only,0,1,0.0

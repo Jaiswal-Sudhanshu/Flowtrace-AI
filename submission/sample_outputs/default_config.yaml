@@ -1,0 +1,30 @@
+# FlowTrace AI Default Configuration
+schema_version: "0.1.0"
+environment: "development"
+log_level: "INFO"
+
+seed:
+  default_seed: 42
+  salt: "flowtrace-v1"
+
+paths:
+  datasets_dir: "datasets"
+  experiments_dir: "experiments"
+  reports_dir: "reports"
+  sqlite_path: "experiments/flowtrace.db"
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+
+benchmark:
+  scene_schema_version: "1.0.0"
+  task_schema_version: "1.0.0"
+  supported_task_families:
+    - "component_identification"
+    - "direct_connection"
+    - "directed_reachability"
+    - "valve_isolation"
+    - "alternative_route"
+    - "counterfactual_reasoning"
+    - "visual_robustness"

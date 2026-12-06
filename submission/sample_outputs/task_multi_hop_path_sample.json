@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "ft_989e3100b7c00c",
+  "scene_id": "scene_65b2cf5a6200",
+  "seed": 15331073319785384594,
+  "question_family": "multi_hop_path",
+  "question_spec": {
+    "question_family": "multi_hop_path",
+    "graph_mode": "operational",
+    "answer_type": "hop_count",
+    "source_id": "T01",
+    "target_id": "T03",
+    "relevant_component_ids": [
+      "T01",
+      "T03"
+    ],
+    "parameters": {},
+    "template_id": "min_hops_v1"
+  },
+  "question": "What is the minimum number of pipeline connections required to reach destination tank T03 from source tank T01 through operational components? Answer with an integer or \"UNREACHABLE\".",
+  "image_path": "images/scene_000007.png",
+  "answer_type": "hop_count",
+  "reference_answer": 6,
+  "scene_difficulty": 2,
+  "topology_family": "converging",
+  "theme": "engineering",
+  "complexity": {
+    "reasoning_depth": 6,
+    "min_relevant_path_length": 6,
+    "branch_count": 0,
+    "relevant_state_dependent_components": 0,
+    "alternative_path_count": 1,
+    "relevant_component_count": 2,
+    "distractor_component_count": 10,
+    "has_directed_cycle": false
+  },
+  "semantic_fingerprint": "989e3100b7c00c8ee28f484202c0839d0149db98a0d7e16dddff1e8caac714f1",
+  "primary_solver_result": {
+    "solver_name": "networkx_primary",
+    "success": true,
+    "answer": 6,
+    "error": null,
+    "explanation": "Minimum hop count T01->T03: 6.",
+    "details": {}
+  },
+  "secondary_solver_result": {
+    "solver_name": "native_python_secondary",
+    "success": true,
+    "answer": 6,
+    "error": null,
+    "explanation": "",
+    "details": {}
+  },
+  "validation_status": "valid",
+  "response_format_instructions": "FlowTrace Simplified Connectivity Rules: (1) Flow follows directed pipeline arrows only and cannot travel backward. (2) Pipeline crossings marked with a bridge arc (no junction dot) do not connect. (3) Operational flow requires ACTIVE tanks/check-valves/junctions/filters, ON pumps, and OPEN isolation valves; CLOSED/OFF/FAULT/BLK/EMPTY/ISOL states block flow. Return ONLY valid JSON with a non-negative integer hop count, or \"UNREACHABLE\" if no operational path exists: {\"answer\": 4} or {\"answer\": \"UNREACHABLE\"}.",
+  "generation_metadata": {
+    "source_scene_folder": "scene_000007",
+    "master_seed": 42
+  }
+}

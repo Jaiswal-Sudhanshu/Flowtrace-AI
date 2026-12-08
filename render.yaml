@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: flowtrace-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: FLOWTRACE_ENV
+        value: production
+      - key: FLOWTRACE_API_HOST
+        value: 0.0.0.0
+      - key: FLOWTRACE_FRONTEND_DIST
+        value: /app/frontend/dist
+      - key: FLOWTRACE_DB_PATH
+        value: experiments/flowtrace.db
+      - key: FLOWTRACE_AUTO_RESTORE_SUBMISSION
+        value: "true"

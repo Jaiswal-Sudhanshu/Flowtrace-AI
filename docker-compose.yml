@@ -5,24 +5,25 @@ services:
       dockerfile: Dockerfile
     container_name: flowtrace-ai
     ports:
-      - "8000:8000"
+      - "10000:10000"
     env_file:
       - path: .env
         required: false
     environment:
+      PORT: "10000"
       FLOWTRACE_ENV: ${FLOWTRACE_ENV:-production}
       FLOWTRACE_LOG_LEVEL: ${FLOWTRACE_LOG_LEVEL:-INFO}
       FLOWTRACE_DEFAULT_SEED: ${FLOWTRACE_DEFAULT_SEED:-42}
       FLOWTRACE_API_HOST: 0.0.0.0
-      FLOWTRACE_API_PORT: 8000
       FLOWTRACE_FRONTEND_DIST: /app/frontend/dist
+      FLOWTRACE_AUTO_RESTORE_SUBMISSION: "true"
     volumes:
       - ./configs:/app/configs:ro
       - ./datasets:/app/datasets
       - ./experiments:/app/experiments
       - ./reports:/app/reports
     healthcheck:
-      test: [ "CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)" ]
+      test: ["CMD", "python", "-c", "import os, urllib.request; port = os.environ.get('PORT', '10000'); urllib.request.urlopen(f'http://127.0.0.1:{port}/api/health', timeout=3)"]
       interval: 30s
       timeout: 5s
       retries: 3

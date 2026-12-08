@@ -13,13 +13,52 @@ import type {
   OverviewStats,
 } from "./types/api";
 
+const VALID_SECTIONS: SectionId[] = [
+  "overview",
+  "explorer",
+  "twins",
+  "evaluation",
+  "validation",
+  "methodology",
+];
+
+function sectionFromPathname(pathname: string): SectionId {
+  const seg = pathname.replace(/^\/+|\/+$/g, "").split("/")[0]?.toLowerCase();
+  if (seg && (VALID_SECTIONS as string[]).includes(seg)) {
+    return seg as SectionId;
+  }
+  return "overview";
+}
+
+function pathForSection(sec: SectionId): string {
+  return sec === "overview" ? "/" : `/${sec}`;
+}
+
 export function App() {
-  const [section, setSection] = useState<SectionId>("overview");
+  const [section, setSection] = useState<SectionId>(() =>
+    sectionFromPathname(window.location.pathname),
+  );
   const [overview, setOverview] = useState<OverviewStats | null>(null);
   const [datasets, setDatasets] = useState<DatasetSummaryItem[]>([]);
   const [experiments, setExperiments] = useState<ExperimentRecord[]>([]);
   const [loading, setLoading] = useState(true);
   const [backendError, setBackendError] = useState<string | null>(null);
+
+  const navigate = (next: SectionId) => {
+    setSection(next);
+    const targetPath = pathForSection(next);
+    if (window.location.pathname !== targetPath) {
+      window.history.pushState(null, "", targetPath);
+    }
+  };
+
+  useEffect(() => {
+    const onPopState = () => {
+      setSection(sectionFromPathname(window.location.pathname));
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -46,7 +85,7 @@ export function App() {
   return (
     <Layout
       active={section}
-      onSelect={setSection}
+      onSelect={navigate}
       overview={overview}
       backendError={backendError}
     >
@@ -54,7 +93,7 @@ export function App() {
         <ResearchOverview
           overview={overview}
           loading={loading}
-          onNavigate={setSection}
+          onNavigate={navigate}
         />
       )}
       {section === "explorer" && <DatasetExplorer datasets={datasets} />}

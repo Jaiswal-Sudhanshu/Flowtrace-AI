@@ -1,4 +1,4 @@
-# Stage 1: Reproducible production frontend bundle (no dev artifacts in final image)
+# Stage 1: Reproducible production frontend bundle
 FROM node:22.14.0-alpine3.21 AS frontend-builder
 
 WORKDIR /frontend
@@ -13,10 +13,11 @@ FROM python:3.12.11-slim-bookworm
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
+    PORT=10000 \
     FLOWTRACE_ENV=production \
     FLOWTRACE_API_HOST=0.0.0.0 \
-    FLOWTRACE_API_PORT=8000 \
-    FLOWTRACE_FRONTEND_DIST=/app/frontend/dist
+    FLOWTRACE_FRONTEND_DIST=/app/frontend/dist \
+    FLOWTRACE_AUTO_RESTORE_SUBMISSION=true
 
 WORKDIR /app
 
@@ -34,22 +35,23 @@ COPY configs ./configs
 COPY src ./src
 RUN pip install --no-cache-dir --no-deps .
 
-# Bake sample benchmark datasets, SQLite persistence, reports, and built frontend
+# Bake datasets, reports, sanitized historical submission records, and built frontend
 COPY datasets ./datasets
-COPY experiments ./experiments
 COPY reports ./reports
+COPY submission/experiments ./submission/experiments
 COPY --from=frontend-builder /frontend/dist /app/frontend/dist
 
-# Non-root runtime user
-RUN groupadd --system flowtrace && \
+# Create writable runtime directory for fresh SQLite persistence and run non-root
+RUN mkdir -p /app/experiments && \
+    groupadd --system flowtrace && \
     useradd --system --gid flowtrace --home-dir /app --shell /usr/sbin/nologin flowtrace && \
     chown -R flowtrace:flowtrace /app
 
 USER flowtrace
 
-EXPOSE 8000
+EXPOSE 10000
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
-    CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"
+    CMD python -c "import os, urllib.request; port = os.environ.get('PORT', '10000'); urllib.request.urlopen(f'http://127.0.0.1:{port}/api/health', timeout=3)"
 
-CMD ["uvicorn", "flowtrace.api.app:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "exec uvicorn flowtrace.api.app:app --host 0.0.0.0 --port ${PORT:-10000}"]

@@ -12,6 +12,12 @@ ENV/
 *.pem
 *.key
 
+# Local database state (container creates fresh experiments/flowtrace.db on boot)
+experiments/
+*.db
+*.db-shm
+*.db-wal
+
 # Caches & temporary build outputs
 __pycache__/
 *.py[cod]

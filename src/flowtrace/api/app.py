@@ -18,6 +18,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from flowtrace import __version__
+from flowtrace.api.bootstrap import bootstrap_historical_experiments
 from flowtrace.api.dashboard_service import (
     MutationLabResponse,
     OverviewStatsResponse,
@@ -145,7 +146,10 @@ def create_app(config: FlowTraceConfig | None = None) -> FastAPI:
             "http://localhost:4173",
             "http://127.0.0.1:8000",
             "http://localhost:8000",
+            "http://127.0.0.1:10000",
+            "http://localhost:10000",
         ],
+        allow_origin_regex=r"^https://[a-zA-Z0-9-]+\.onrender\.com$",
         allow_methods=["GET", "POST"],
         allow_headers=["*"],
     )
@@ -153,6 +157,8 @@ def create_app(config: FlowTraceConfig | None = None) -> FastAPI:
     def _get_store() -> ExperimentStore:
         cfg: FlowTraceConfig = application.state.config
         return ExperimentStore(cfg.paths.sqlite_path)
+
+    bootstrap_historical_experiments(resolved_config, _get_store())
 
     def _get_dataset_entry(dataset_id: str) -> tuple[str, Path, dict[str, Any]]:
         ds_id = _validate_safe_id(dataset_id)

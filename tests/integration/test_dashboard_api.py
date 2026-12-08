@@ -194,6 +194,7 @@ def test_production_static_frontend_and_no_credentials_startup(
         "flowtrace.api.dashboard_service.get_provider_credential_status",
         lambda: {"google_gemini": False, "openai": False, "anthropic": False},
     )
+    monkeypatch.setenv("FLOWTRACE_AUTO_RESTORE_SUBMISSION", "0")
     cfg = load_config(
         env={
             "FLOWTRACE_ENV": "production",
@@ -207,6 +208,10 @@ def test_production_static_frontend_and_no_credentials_startup(
     root_res = client.get("/")
     assert root_res.status_code == 200
     assert "FlowTrace" in root_res.text
+    for route in ("/explorer", "/twins", "/evaluation", "/validation", "/methodology"):
+        spa_res = client.get(route)
+        assert spa_res.status_code == 200
+        assert "FlowTrace" in spa_res.text
     asset_res = client.get("/assets/app.js")
     assert asset_res.status_code == 200
     assert "console.log" in asset_res.text
@@ -219,3 +224,48 @@ def test_production_static_frontend_and_no_credentials_startup(
         "anthropic": False,
     }
     assert ov["live_evaluation_status"] == "pending"
+
+
+def test_production_fresh_db_restores_sanitized_gemini_stage_a(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setenv("FLOWTRACE_AUTO_RESTORE_SUBMISSION", "1")
+    monkeypatch.setattr(
+        "flowtrace.api.dashboard_service.get_provider_credential_status",
+        lambda: {"google_gemini": False, "openai": False, "anthropic": False},
+    )
+    fresh_db = tmp_path / "fresh_subdir" / "flowtrace.db"
+    assert not fresh_db.exists()
+
+    cfg = load_config(
+        env={
+            "FLOWTRACE_ENV": "production",
+            "FLOWTRACE_DATA_DIR": "datasets",
+            "FLOWTRACE_REPORTS_DIR": "reports",
+            "FLOWTRACE_DB_PATH": str(fresh_db),
+        }
+    )
+    client = TestClient(create_app(config=cfg))
+    assert fresh_db.is_file()
+
+    ov = client.get("/api/overview").json()
+    assert ov["live_evaluation_status"] == "available"
+    assert ov["successful_live_experiments_count"] == 1
+    assert ov["live_experiments_count"] == 1
+
+    metrics = client.get("/api/experiments/exp_708d813ce451/metrics").json()
+    img_summary = metrics["mode_summaries"]["image"]
+    assert img_summary["valid_accuracy"]["numerator"] == 4
+    assert img_summary["valid_accuracy"]["denominator"] == 5
+    assert img_summary["valid_accuracy"]["value"] == 0.8
+    assert img_summary["total_input_tokens"] == 6598
+    assert img_summary["total_output_tokens"] == 61
+    assert img_summary["mean_latency_ms"] == 2908.3
+    assert metrics["failure_counts"] == {"multi_hop_path_error": 1}
+    assert metrics["representative_failures"][0]["task_id"] == "ft_2028a84ddcad62"
+    assert metrics["representative_failures"][0]["parsed_answer"] == 7
+
+    dl_md = client.get("/api/reports/exp_708d813ce451/download/research_report.md")
+    assert dl_md.status_code == 200
+    assert "exp_708d813ce451" in dl_md.text
